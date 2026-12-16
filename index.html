@@ -65,16 +65,16 @@ header.top{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1
 .mnav.open{display:block}
 .mnav .sh{position:absolute;inset:0;background:rgb(0 0 0/.55);opacity:0;transition:opacity .3s}
 .mnav.open .sh{opacity:1}
-.mnav nav{position:absolute;left:0;top:0;bottom:0;width:min(300px,88vw);background:var(--vel);display:flex;flex-direction:column;overflow:auto;transform:translateX(-100%);transition:transform .32s cubic-bezier(.4,0,.2,1)}
+.mnav nav{position:absolute;left:0;top:0;bottom:0;width:min(300px,88vw);background:var(--bg);display:flex;flex-direction:column;overflow:auto;transform:translateX(-100%);transition:transform .32s cubic-bezier(.4,0,.2,1)}
 .mnav.open nav{transform:translateX(0)}
-.mn-top{display:flex;align-items:center;justify-content:space-between;padding:20px 24px 16px;border-bottom:1px solid rgba(201,169,97,.2)}
-.mn-logo img{height:38px;filter:invert(1);mix-blend-mode:screen;opacity:.9}
-.mn-close{background:none;border:none;cursor:pointer;color:rgba(243,236,216,.5);font-size:22px;padding:4px;line-height:1;transition:color .2s}
-.mn-close:hover{color:var(--gold)}
-.mn-sec{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(201,169,97,.5);padding:20px 24px 4px;font-family:'Jost',sans-serif}
-.mnav nav a{display:block;padding:11px 24px;color:rgba(243,236,216,.78);text-decoration:none;font-size:21px;font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:.02em;transition:color .2s,padding-left .15s}
+.mn-top{display:flex;align-items:center;justify-content:space-between;padding:20px 24px 16px;border-bottom:1px solid var(--line)}
+.mn-logo img{height:38px}
+.mn-close{background:none;border:none;cursor:pointer;color:var(--mut);font-size:22px;padding:4px;line-height:1;transition:color .2s}
+.mn-close:hover{color:var(--ink)}
+.mn-sec{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);padding:20px 24px 4px;font-family:'Jost',sans-serif}
+.mnav nav a{display:block;padding:11px 24px;color:var(--ink);text-decoration:none;font-size:21px;font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:.02em;transition:color .2s,padding-left .15s}
 .mnav nav a:hover,.mnav nav a.on{color:var(--gold);padding-left:30px}
-.mn-foot{padding:20px 24px;border-top:1px solid rgba(201,169,97,.15);color:rgba(243,236,216,.35);font-size:12px;line-height:1.7;font-family:'Jost',sans-serif}
+.mn-foot{padding:20px 24px;border-top:1px solid var(--line);color:var(--mut);font-size:12px;line-height:1.7;font-family:'Jost',sans-serif}
 
 /* ── Hero ── */
 main{min-height:60vh}
