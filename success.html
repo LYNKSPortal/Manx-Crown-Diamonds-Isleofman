@@ -13,7 +13,7 @@
  <meta name="format-detection" content="telephone=no">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Order Confirmed - Manx Crown Diamonds</title>
- <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
  <style>
  * { margin: 0; padding: 0; box-sizing: border-box; }
  :root { --primary-gold: #C9A961; --dark-navy: #2B2D42; --deep-black: #0A0A0A; --cream: #F8F6F0; }
@@ -61,6 +61,7 @@ header { background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.08); }
 }
 </style>
 <!-- logo-mobile-fix -->
+<link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
 
@@ -109,15 +110,40 @@ header { background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.08); }
  </div>
  </div>
 
- <footer>
- <p style="color: var(--primary-gold); margin-bottom: 15px; font-size: 16px;">Manx Crown Diamonds</p>
- <p style="color: #999; margin-bottom: 20px;"><a href="mailto:andy@manxcrowndiamonds.com">andy@manxcrowndiamonds.com</a> | +44 7624 368505</p>
- <p style="margin-bottom: 20px;">
- <a href="terms.html">Terms &amp; Conditions</a> | 
- <a href="privacy-policy.html">Privacy Policy</a>
- </p>
- <p style="color: #666;">&copy; 2025 Manx Crown Diamonds. All rights reserved.</p>
- </footer>
+ <footer class="site-footer">
+ <div class="footer-inner">
+  <div class="footer-grid">
+   <div class="footer-brand">
+    <a href="index.html" class="logo"><svg viewBox="0 0 48 38" width="34" height="27" aria-hidden="true"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c977"/><stop offset="1" stop-color="#a87d2c"/></linearGradient></defs><path d="M4 30 2 9l12 9 10-15 10 15 12-9-2 21z" fill="url(#hcg)"/><rect x="4" y="32" width="40" height="4" rx="1" fill="url(#hcg)"/><circle cx="2" cy="8" r="2.4" fill="#e9c977"/><circle cx="24" cy="3" r="2.6" fill="#e9c977"/><circle cx="46" cy="8" r="2.4" fill="#e9c977"/><path d="M24 15l4 5-4 6-4-6z" fill="#fff" opacity=".85"/></svg><span><span class="logo-word">MANX CROWN</span><span class="logo-sub">DIAMONDS</span></span></a>
+    <p>Handcrafted luxury jewellery for life's most precious moments, made to order on the Isle of Man.</p>
+    <p><a href="tel:+447624368505">+44 7624 368505</a><br><a href="mailto:andy@manxcrowndiamonds.com">andy@manxcrowndiamonds.com</a></p>
+   </div>
+   <div class="footer-col"><h4>Collections</h4>
+    <a href="diamond-rings.html">Rings</a>
+    <a href="website/earrings.html">Earrings</a>
+    <a href="website/bracelets.html">Bracelets</a>
+    <a href="website/necklaces.html">Necklaces</a>
+    <a href="watches.html">Watches</a>
+   </div>
+   <div class="footer-col"><h4>Service</h4>
+    <a href="bespoke-request.html">Bespoke design</a>
+    <a href="terms.html">Delivery &amp; returns</a>
+    <a href="terms.html">Ring sizes</a>
+    <a href="terms.html">Certification</a>
+   </div>
+   <div class="footer-col"><h4>About</h4>
+    <a href="website/about.html">Our story</a>
+    <a href="website/contact.html">Contact</a>
+    <a href="terms.html">Terms &amp; Conditions</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+   </div>
+  </div>
+  <div class="footer-bottom">
+   <span>&copy; 2025 Manx Crown Diamonds, Isle of Man. All rights reserved.</span>
+   <span><a href="terms.html">Terms</a> &middot; <a href="privacy-policy.html">Privacy</a></span>
+  </div>
+ </div>
+</footer>
 
  <script>
  var order = JSON.parse(localStorage.getItem('mcdPendingOrder') || 'null');

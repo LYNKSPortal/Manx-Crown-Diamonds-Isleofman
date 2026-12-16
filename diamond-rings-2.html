@@ -14,7 +14,7 @@
  <meta name="format-detection" content="telephone=no">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Diamond Rings - Page 2 - Manx Crown Diamonds</title>
- <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
  <style>
  * { margin: 0; padding: 0; box-sizing: border-box; }
  body { font-family: 'Montserrat', sans-serif; color: #2B2D42; }
@@ -99,13 +99,15 @@
 }
 </style>
 <!-- page-header-logo-mobile-fix -->
+<link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
 
- <div class="mobile-nav" id="mobileNav">
+ <div class="ann">Free insured delivery on every piece &middot; IGI certified lab-grown diamonds as standard</div>
+<div class="mobile-nav" id="mobileNav">
  <div class="mobile-nav-top">
- <img src="images/logo-mcd.jpg" alt="Manx Crown Diamonds" class="logo-img">
- <button class="mobile-nav-close" onclick="closeMobileNav()">&#x2715;</button>
+  <a href="index.html" class="logo"><svg viewBox="0 0 48 38" width="34" height="27" aria-hidden="true"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c977"/><stop offset="1" stop-color="#a87d2c"/></linearGradient></defs><path d="M4 30 2 9l12 9 10-15 10 15 12-9-2 21z" fill="url(#hcg)"/><rect x="4" y="32" width="40" height="4" rx="1" fill="url(#hcg)"/><circle cx="2" cy="8" r="2.4" fill="#e9c977"/><circle cx="24" cy="3" r="2.6" fill="#e9c977"/><circle cx="46" cy="8" r="2.4" fill="#e9c977"/><path d="M24 15l4 5-4 6-4-6z" fill="#fff" opacity=".85"/></svg><span><span class="logo-word">MANX CROWN</span><span class="logo-sub">DIAMONDS</span></span></a>
+  <button class="mobile-nav-close" onclick="closeMobileNav()">&#x2715;</button>
  </div>
  <a href="index.html">Home</a>
  <a href="diamond-rings.html">Rings</a>
@@ -116,40 +118,35 @@
  <a href="bespoke-request.html">Bespoke</a>
  <a href="website/about.html">About</a>
  <a href="website/contact.html">Contact</a>
- </div>
-
- <header>
+</div>
+<header class="site-header">
  <div class="header-inner">
- <a href="index.html">
- <img src="images/logo-mcd.jpg" alt="Manx Crown Diamonds" class="logo-img">
- </a>
- <nav>
- <ul>
- <li><a href="index.html">Home</a></li>
- <li class="has-dropdown">
- <a href="#">Jewellery</a>
- <div class="dropdown-panel">
- <a href="diamond-rings.html">Rings</a>
- <a href="website/earrings.html">Earrings</a>
- <a href="website/bracelets.html">Bracelets</a>
- <a href="website/necklaces.html">Necklaces</a>
+  <button class="mobile-menu-btn" onclick="openMobileNav()">&#9776;</button>
+  <a href="index.html" class="logo"><svg viewBox="0 0 48 38" width="34" height="27" aria-hidden="true"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c977"/><stop offset="1" stop-color="#a87d2c"/></linearGradient></defs><path d="M4 30 2 9l12 9 10-15 10 15 12-9-2 21z" fill="url(#hcg)"/><rect x="4" y="32" width="40" height="4" rx="1" fill="url(#hcg)"/><circle cx="2" cy="8" r="2.4" fill="#e9c977"/><circle cx="24" cy="3" r="2.6" fill="#e9c977"/><circle cx="46" cy="8" r="2.4" fill="#e9c977"/><path d="M24 15l4 5-4 6-4-6z" fill="#fff" opacity=".85"/></svg><span><span class="logo-word">MANX CROWN</span><span class="logo-sub">DIAMONDS</span></span></a>
+  <nav class="header-nav">
+   <ul>
+    <li><a href="diamond-rings.html">Rings</a></li>
+    <li class="has-dropdown"><a href="#">Jewellery</a>
+     <div class="dropdown-panel">
+      <a href="website/earrings.html">Earrings</a>
+      <a href="website/bracelets.html">Bracelets</a>
+      <a href="website/necklaces.html">Necklaces</a>
+     </div>
+    </li>
+    <li><a href="watches.html">Watches</a></li>
+    <li><a href="bespoke-request.html">Bespoke</a></li>
+    <li><a href="website/about.html">About</a></li>
+    <li><a href="website/contact.html">Contact</a></li>
+   </ul>
+  </nav>
+  <div class="header-tools">
+   <a href="basket.html" class="cart-link tb" aria-label="Basket"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b class="cart-badge" id="basketCount"></b></a>
+  </div>
  </div>
- </li>
- <li><a href="watches.html">Watches</a></li>
- <li><a href="bespoke-request.html">Bespoke</a></li>
- <li><a href="website/about.html">About</a></li>
- <li><a href="website/contact.html">Contact</a></li>
- </ul>
- </nav>
- <div class="header-actions">
- <a href="basket.html" class="cart-link">&#128722;<span class="cart-badge" id="basketCount">0</span></a>
- <button class="mobile-menu-btn" onclick="openMobileNav()">&#9776;</button>
- </div>
- </div>
- </header>
- <script>(function(){var b=JSON.parse(localStorage.getItem('mcdBasket')||'[]');var e=document.getElementById('basketCount');if(e){e.textContent=b.length;e.style.display=b.length>0?'flex':'none';}})();
- function openMobileNav(){document.getElementById('mobileNav').classList.add('open');}
- function closeMobileNav(){document.getElementById('mobileNav').classList.remove('open');}</script>
+</header>
+<script>(function(){var b=JSON.parse(localStorage.getItem('mcdBasket')||'[]');var e=document.getElementById('basketCount');if(e){e.textContent=b.length;e.style.display=b.length>0?'flex':'none';}})();
+function openMobileNav(){document.getElementById('mobileNav').classList.add('open');}
+function closeMobileNav(){document.getElementById('mobileNav').classList.remove('open');}</script>
 
  <div class="page-header">
  <img src="images/logo-mcd.jpg" alt="" class="page-header-logo" aria-hidden="true">
@@ -381,14 +378,39 @@
  <span style="display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; background:#C9A961; color:white; font-size:14px; font-weight:600; letter-spacing:1px;">2</span>
  </div>
 
- <footer>
- <p style="color: var(--primary-gold); margin-bottom: 15px; font-size: 16px;">Manx Crown Diamonds</p>
- <p style="color: #999; margin-bottom: 20px;"><a href="mailto:andy@manxcrowndiamonds.com">andy@manxcrowndiamonds.com</a> | +44 7624 368505</p>
- <p style="margin-bottom: 20px;">
- <a href="terms.html">Terms &amp; Conditions</a> | 
- <a href="privacy-policy.html">Privacy Policy</a>
- </p>
- <p style="color: #666;">&copy; 2025 Manx Crown Diamonds. All rights reserved.</p>
- </footer>
+ <footer class="site-footer">
+ <div class="footer-inner">
+  <div class="footer-grid">
+   <div class="footer-brand">
+    <a href="index.html" class="logo"><svg viewBox="0 0 48 38" width="34" height="27" aria-hidden="true"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c977"/><stop offset="1" stop-color="#a87d2c"/></linearGradient></defs><path d="M4 30 2 9l12 9 10-15 10 15 12-9-2 21z" fill="url(#hcg)"/><rect x="4" y="32" width="40" height="4" rx="1" fill="url(#hcg)"/><circle cx="2" cy="8" r="2.4" fill="#e9c977"/><circle cx="24" cy="3" r="2.6" fill="#e9c977"/><circle cx="46" cy="8" r="2.4" fill="#e9c977"/><path d="M24 15l4 5-4 6-4-6z" fill="#fff" opacity=".85"/></svg><span><span class="logo-word">MANX CROWN</span><span class="logo-sub">DIAMONDS</span></span></a>
+    <p>Handcrafted luxury jewellery for life's most precious moments, made to order on the Isle of Man.</p>
+    <p><a href="tel:+447624368505">+44 7624 368505</a><br><a href="mailto:andy@manxcrowndiamonds.com">andy@manxcrowndiamonds.com</a></p>
+   </div>
+   <div class="footer-col"><h4>Collections</h4>
+    <a href="diamond-rings.html">Rings</a>
+    <a href="website/earrings.html">Earrings</a>
+    <a href="website/bracelets.html">Bracelets</a>
+    <a href="website/necklaces.html">Necklaces</a>
+    <a href="watches.html">Watches</a>
+   </div>
+   <div class="footer-col"><h4>Service</h4>
+    <a href="bespoke-request.html">Bespoke design</a>
+    <a href="terms.html">Delivery &amp; returns</a>
+    <a href="terms.html">Ring sizes</a>
+    <a href="terms.html">Certification</a>
+   </div>
+   <div class="footer-col"><h4>About</h4>
+    <a href="website/about.html">Our story</a>
+    <a href="website/contact.html">Contact</a>
+    <a href="terms.html">Terms &amp; Conditions</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+   </div>
+  </div>
+  <div class="footer-bottom">
+   <span>&copy; 2025 Manx Crown Diamonds, Isle of Man. All rights reserved.</span>
+   <span><a href="terms.html">Terms</a> &middot; <a href="privacy-policy.html">Privacy</a></span>
+  </div>
+ </div>
+</footer>
 </body>
 </html>
