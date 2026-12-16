@@ -52,12 +52,13 @@ header.top{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1
 .links a{text-decoration:none;font-size:14px;padding:6px 0;border-bottom:1px solid transparent;letter-spacing:.02em;transition:color .2s,border-color .2s}
 .links a:hover,.links a.on{color:var(--gold);border-color:var(--gold)}
 .tools{margin-left:auto;display:flex;gap:2px}
+.nav-left{display:flex;gap:2px}
 .tb{position:relative;width:44px;height:44px;display:grid;place-items:center;background:none;border:0;cursor:pointer;text-decoration:none;color:var(--ink);transition:color .2s}
 .tb:hover{color:var(--gold)}
 .tb b{position:absolute;top:5px;right:3px;min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#fff;font-size:11px;display:grid;place-items:center;padding:0 4px;font-weight:500}
 .tb b:empty{display:none}
 .burger{display:none}
-@media(max-width:1060px){.links{display:none}.burger{display:grid}.nav .logo{position:absolute;left:50%;transform:translateX(-50%)}.dsk-wish{display:none}}
+@media(max-width:1060px){.links{display:none}.burger{display:grid}.nav{justify-content:space-between;gap:0}.nav .logo{position:absolute;left:50%;transform:translateX(-50%)}.tools{margin-left:0}.dsk-wish{display:none}}
 @media(min-width:1061px){.mob-wish{display:none}}
 @media(max-width:420px){.logo img{height:38px}}
 .mnav{position:fixed;inset:0;z-index:60;display:none}
@@ -301,8 +302,10 @@ footer .logo img{height:60px;filter:invert(1);mix-blend-mode:screen}
 <div class="ann">Fully insured delivery on every piece &middot; IGI &amp; GIA certified lab-grown diamonds as standard</div>
 <header class="top">
  <div class="wrap nav">
-  <button class="tb burger" id="burger" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
-  <a class="tb mob-wish" href="#wishlist" aria-label="Wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg><b id="wc2"></b></a>
+  <div class="nav-left">
+   <button class="tb burger" id="burger" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+   <a class="tb mob-wish" href="#wishlist" aria-label="Wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg><b id="wc2"></b></a>
+  </div>
   <a class="logo" href="#home" aria-label="Manx Crown Diamonds home"><img src="images/logo-mcd.jpg" alt="Manx Crown Diamonds"></a>
   <nav class="links" id="links">
    <a href="#home">Home</a>
