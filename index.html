@@ -1,1135 +1,1117 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DT8J769N1L"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-DT8J769N1L');
-</script>
- <meta charset="UTF-8">
- <meta name="format-detection" content="telephone=no">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Manx Crown Diamonds - Luxury Bespoke Jewellery | Isle of Man</title>
- <meta name="description" content="Manx Crown Diamonds — luxury bespoke jewellery from the Isle of Man. Shop IGI & GIA certified diamond rings, earrings, necklaces, bracelets and fine watches.">
- <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
- <style>
- *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
- :root {
- --gold: #C9A961;
- --gold-dark: #A8883F;
- --navy: #2B2D42;
- --black: #0A0A0A;
- --cream: #F8F6F0;
- --grey: #8D8D8D;
- }
-
- html { scroll-behavior: smooth; }
-
- body {
- font-family: 'Montserrat', sans-serif;
- color: var(--navy);
- overflow-x: hidden;
- line-height: 1.6;
- }
-
- h1, h2, h3, h4 {
- font-family: 'Cormorant Garamond', serif;
- font-weight: 400;
- line-height: 1.2;
- }
-
- a { text-decoration: none; }
-
- /* ── TOP BAR ── */
-/* ── HEADER ── */
- header {
- background: #fff;
- position: sticky;
- top: 0;
- z-index: 1000;
- box-shadow: 0 1px 0 rgba(0,0,0,0.08);
- }
- .header-inner {
- max-width: 1400px;
- margin: 0 auto;
- padding: 0 40px;
- height: 80px;
- display: flex;
- align-items: center;
- justify-content: space-between;
- gap: 40px;
- }
- .logo-img {
- height: 52px;
- width: auto;
- display: block; opacity: 0.6; }
-
- /* Desktop Nav */
- nav { flex: 1; display: flex; justify-content: center; }
- nav ul {
- list-style: none;
- display: flex;
- align-items: center;
- gap: 0;
- }
- nav ul li { position: relative; }
- nav ul li a {
- display: block;
- padding: 28px 20px;
- font-size: 13px;
- letter-spacing: 1.5px;
- text-transform: uppercase;
- color: var(--navy);
- transition: color 0.2s;
- }
- nav ul li a:hover { color: var(--gold); }
-
- /* Dropdown */
- .has-dropdown { position: relative; }
- .has-dropdown > a::after {
- content: ' ▾';
- font-size: 10px;
- vertical-align: middle;
- }
- .dropdown-panel {
- position: absolute;
- top: 100%;
- left: 50%;
- transform: translateX(-50%);
- background: #fff;
- min-width: 200px;
- box-shadow: 0 12px 40px rgba(0,0,0,0.12);
- border-top: 2px solid var(--gold);
- opacity: 0;
- visibility: hidden;
- transform: translateX(-50%) translateY(-6px);
- transition: all 0.25s ease;
- }
- .has-dropdown:hover .dropdown-panel {
- opacity: 1;
- visibility: visible;
- transform: translateX(-50%) translateY(0);
- }
- .dropdown-panel a {
- display: block;
- padding: 14px 22px;
- font-size: 12px;
- letter-spacing: 1px;
- text-transform: uppercase;
- color: var(--navy);
- border-bottom: 1px solid rgba(0,0,0,0.05);
- transition: all 0.2s;
- }
- .dropdown-panel a:last-child { border-bottom: none; }
- .dropdown-panel a:hover {
- color: var(--gold);
- background: var(--cream);
- padding-left: 28px;
- }
-
- /* Sub-dropdown (Rings → Diamond Rings / Eternity Bands) */
- .has-subdropdown {
- position: relative;
- }
- .has-subdropdown > a::after {
- content: ' ›';
- font-size: 14px;
- float: right;
- margin-left: 8px;
- }
- .sub-panel {
- position: absolute;
- top: 0;
- left: 100%;
- background: #fff;
- min-width: 200px;
- box-shadow: 0 12px 40px rgba(0,0,0,0.12);
- border-top: 2px solid var(--gold);
- opacity: 0;
- visibility: hidden;
- transform: translateX(-4px);
- transition: all 0.2s ease;
- }
- .has-subdropdown:hover .sub-panel {
- opacity: 1;
- visibility: visible;
- transform: translateX(0);
- }
- .sub-panel a {
- display: block;
- padding: 14px 22px;
- font-size: 12px;
- letter-spacing: 1px;
- text-transform: uppercase;
- color: var(--navy);
- border-bottom: 1px solid rgba(0,0,0,0.05);
- transition: all 0.2s;
- }
- .sub-panel a:last-child { border-bottom: none; }
- .sub-panel a:hover {
- color: var(--gold);
- background: var(--cream);
- padding-left: 28px;
- }
-
- /* Header actions */
- .header-actions { display: flex; align-items: center; gap: 16px; }
- .cart-link {
- position: relative;
- font-size: 22px;
- color: var(--navy);
- transition: color 0.2s;
- }
- .cart-link:hover { color: var(--gold); }
- .cart-badge {
- position: absolute;
- top: -6px;
- right: -8px;
- background: #2B2D42;
- color: white;
- border-radius: 50%;
- width: 18px;
- height: 18px;
- font-size: 11px;
- font-family: 'Montserrat', sans-serif;
- font-weight: 600;
- display: none;
- align-items: center;
- justify-content: center;
- }
-
- /* Mobile menu button (hidden on desktop) */
- .mobile-menu-btn {
- display: none;
- background: none;
- border: none;
- cursor: pointer;
- font-size: 24px;
- color: var(--navy);
- }
-
- /* ── BUTTONS ── */
- .btn {
- display: inline-block;
- padding: 14px 36px;
- background: var(--gold);
- color: #fff;
- font-family: 'Montserrat', sans-serif;
- font-size: 12px;
- font-weight: 500;
- letter-spacing: 2px;
- text-transform: uppercase;
- transition: all 0.3s;
- border: 2px solid var(--gold);
- cursor: pointer;
- }
- .btn:hover {
- background: var(--gold-dark);
- border-color: var(--gold-dark);
- transform: translateY(-2px);
- }
- .btn-outline {
- background: transparent;
- color: #fff;
- border-color: rgba(255,255,255,0.6);
- }
- .btn-outline:hover {
- background: #fff;
- border-color: #fff;
- color: var(--navy);
- }
- .btn-dark {
- background: var(--navy);
- border-color: var(--navy);
- }
- .btn-dark:hover {
- background: #1a1b2e;
- border-color: #1a1b2e;
- }
-
- /* ── HERO ── */
- .hero {
- background: linear-gradient(150deg, var(--black) 0%, var(--navy) 100%);
- display: flex;
- align-items: flex-start;
- justify-content: center;
- text-align: center;
- color: #fff;
- position: relative;
- overflow: hidden;
- padding: 60px 40px 80px;
- }
- .hero::before {
- content: '';
- position: absolute;
- inset: 0;
- background: radial-gradient(ellipse at 60% 40%, rgba(201,169,97,0.12) 0%, transparent 60%);
- }
- .hero-content {
- position: relative;
- z-index: 1;
- max-width: 900px;
- width: 100%;
- }
- .hero-eyebrow {
- font-size: 11px;
- letter-spacing: 5px;
- text-transform: uppercase;
- color: var(--gold);
- margin-bottom: 24px;
- }
- .hero h1 {
- font-size: clamp(48px, 8vw, 80px);
- color: #fff;
- letter-spacing: 2px;
- margin-bottom: 8px;
- }
- .hero-subtitle {
- font-size: 16px;
- color: rgba(248,246,240,0.8);
- margin-top: 0;
- margin-bottom: 48px;
- font-weight: 300;
- letter-spacing: 0.5px;
- }
- .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
- .hero-categories { display: flex; gap: 20px; justify-content: center; margin-top: 45px; flex-wrap: wrap; }
- .hero-cat { text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 18px; transition: transform 0.3s; width: 180px; }
- .hero-cat:hover { transform: translateY(-8px); }
- .hero-cat-label { border: 1.5px solid white; color: white; padding: 11px 0; text-transform: uppercase; font-size: 12px; letter-spacing: 2.5px; font-family: 'Montserrat', sans-serif; width: 100%; text-align: center; font-weight: 400; background: transparent; transition: background 0.3s, color 0.3s; }
- .hero-cat:hover .hero-cat-label { background: rgba(255,255,255,0.15); }
- .hero-cat-img { width: 177px; height: 200px; overflow: hidden; position: relative; outline: 1.5px solid rgba(255,255,255,0.45); }
- .hero-cat:hover .hero-cat-img { outline: 1.5px solid rgba(255,255,255,0.7); }
- .hero-cat-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; display: block; }
- .hero-cat:hover .hero-cat-img img { transform: scale(1.06); }
-
- /* ── SECTION SHARED ── */
- .section { padding: 100px 40px; }
- .section-light { background: var(--cream); }
- .section-header { text-align: center; margin-bottom: 64px; }
- .eyebrow {
- font-size: 11px;
- letter-spacing: 4px;
- text-transform: uppercase;
- color: var(--gold);
- margin-bottom: 16px;
- }
- .section-header h2 {
- font-size: clamp(36px, 5vw, 52px);
- color: var(--navy);
- margin-bottom: 16px;
- }
- .section-header p {
- font-size: 15px;
- color: var(--grey);
- max-width: 560px;
- margin: 0 auto;
- font-weight: 300;
- }
-
- /* ── CAROUSEL ── */
- .carousel-section { background: #fff; }
- .hero-bg-logo {
- position: absolute;
- top: 66%;
- left: 50%;
- transform: translate(-50%, -50%);
- width: 120%;
- max-width: 1300px;
- opacity: 0.18;
- pointer-events: none;
- z-index: 0;
- will-change: transform;
- filter: grayscale(1) invert(1);
- mix-blend-mode: screen;
- }
- .carousel-outer { position: relative; max-width: 820px; margin: 0 auto; }
-
- .carousel-track-wrap { overflow: hidden; box-shadow: 0 8px 40px rgba(0,0,0,0.07); }
- .carousel-track {
- display: flex;
- transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
- }
- .carousel-slide {
- min-width: 100%;
- display: grid;
- grid-template-columns: 52% 48%;
- min-height: 260px;
- }
- .slide-img {
- overflow: hidden;
- background: #f5f3ef;
- }
- .slide-img img {
- width: 100%;
- height: 100%;
- object-fit: cover;
- object-position: center;
- display: block;
- transition: transform 0.8s ease;
- }
- .carousel-slide:hover .slide-img img { transform: scale(1.04); }
- .slide-info {
- background: #faf9f7;
- display: flex;
- flex-direction: column;
- justify-content: center;
- padding: 32px 40px;
- border-left: 1px solid rgba(201,169,97,0.2);
- }
- .slide-cat {
- font-size: 10px;
- letter-spacing: 4px;
- text-transform: uppercase;
- color: var(--gold);
- margin-bottom: 12px;
- }
- .slide-info h3 {
- font-size: 24px;
- color: var(--navy);
- margin-bottom: 10px;
- line-height: 1.25;
- }
- .slide-info p {
- font-size: 13px;
- color: var(--grey);
- margin-bottom: 16px;
- line-height: 1.8;
- font-weight: 300;
- }
- .slide-price {
- font-family: 'Cormorant Garamond', serif;
- font-size: 22px;
- color: var(--navy);
- margin-bottom: 18px;
- letter-spacing: 0.5px;
- }
- .slide-info .btn {
- align-self: flex-start;
- padding: 11px 28px;
- font-size: 11px;
- letter-spacing: 2.5px;
- }
-
- /* Carousel controls */
- .carousel-nav {
- display: flex;
- align-items: center;
- justify-content: center;
- gap: 16px;
- margin-top: 24px;
- }
- .carousel-arrow {
- width: 36px;
- height: 36px;
- border: 1px solid rgba(43,45,66,0.2);
- background: none;
- cursor: pointer;
- display: flex;
- align-items: center;
- justify-content: center;
- font-size: 14px;
- color: var(--navy);
- transition: all 0.2s;
- }
- .carousel-arrow:hover {
- background: var(--gold);
- border-color: var(--gold);
- color: #fff;
- }
- .carousel-dots {
- display: flex;
- gap: 8px;
- align-items: center;
- }
- .carousel-dot {
- width: 5px;
- height: 5px;
- border-radius: 50%;
- background: rgba(43,45,66,0.15);
- border: none;
- cursor: pointer;
- transition: all 0.3s;
- padding: 0;
- }
- .carousel-dot.active {
- background: var(--gold);
- width: 20px;
- border-radius: 2px;
- }
-
- /* ── CATEGORY GRID ── */
- .categories-grid {
- display: grid;
- grid-template-columns: repeat(4, 1fr);
- gap: 24px;
- max-width: 1200px;
- margin: 0 auto;
- }
- .category-card {
- display: flex;
- flex-direction: column;
- text-align: center;
- border: 1px solid rgba(201,169,97,0.2);
- color: var(--navy);
- transition: all 0.3s;
- background: #fff;
- overflow: hidden;
- }
- .category-card:hover {
- border-color: var(--gold);
- transform: translateY(-4px);
- box-shadow: 0 16px 48px rgba(0,0,0,0.08);
- }
- .category-card-img {
- width: 100%;
- height: 220px;
- overflow: hidden;
- }
- .category-card-img img {
- width: 100%;
- height: 100%;
- object-fit: cover;
- transition: transform 0.4s;
- display: block;
- }
- .category-card:hover .category-card-img img { transform: scale(1.06); }
- .category-card-text {
- padding: 24px 20px;
- }
- .category-card h3 {
- font-size: 22px;
- margin-bottom: 8px;
- }
- .category-card p {
- font-size: 12px;
- color: var(--grey);
- letter-spacing: 1px;
- text-transform: uppercase;
- }
-
- /* ── BESPOKE ── */
- .bespoke-section {
- padding: 120px 40px;
- background: linear-gradient(135deg, var(--navy) 0%, var(--black) 100%);
- color: #fff;
- }
- .bespoke-inner {
- max-width: 1200px;
- margin: 0 auto;
- display: grid;
- grid-template-columns: 1fr 1fr;
- gap: 80px;
- align-items: center;
- }
- .bespoke-eyebrow { color: var(--gold); }
- .bespoke-text h2 {
- font-size: clamp(36px, 4vw, 50px);
- color: #fff;
- margin-bottom: 24px;
- margin-top: 16px;
- }
- .bespoke-text p {
- font-size: 15px;
- color: rgba(248,246,240,0.8);
- line-height: 1.9;
- font-weight: 300;
- margin-bottom: 20px;
- }
- .bespoke-text .btn {
- margin-top: 16px;
- }
- .bespoke-gallery {
- display: grid;
- grid-template-columns: 1fr 1fr;
- gap: 16px;
- }
- .bespoke-img {
- overflow: hidden;
- border: 1px solid rgba(201,169,97,0.25);
- }
- .bespoke-img.full-width {
- grid-column: 1 / -1;
- height: 320px;
- }
- .bespoke-img.half {
- height: 200px;
- }
- .bespoke-img img {
- width: 100%;
- height: 100%;
- object-fit: cover;
- transition: transform 0.5s;
- }
- .bespoke-img:hover img { transform: scale(1.06); }
-
- /* Bespoke placeholder */
- .bespoke-img-placeholder {
- background: rgba(255,255,255,0.05);
- display: flex;
- align-items: center;
- justify-content: center;
- flex-direction: column;
- gap: 8px;
- color: rgba(255,255,255,0.3);
- font-size: 13px;
- letter-spacing: 1px;
- text-transform: uppercase;
- }
- .bespoke-img-placeholder::before {
- content: '✦';
- font-size: 24px;
- color: rgba(201,169,97,0.4);
- }
-
- /* ── FOOTER ── */
- footer {
- background: var(--black);
- color: rgba(255,255,255,0.7);
- padding: 70px 40px 30px;
- }
- .footer-grid {
- max-width: 1200px;
- margin: 0 auto;
- display: grid;
- grid-template-columns: 2fr 1fr 1fr 1fr;
- gap: 60px;
- margin-bottom: 50px;
- }
- .footer-brand .logo-img {
- height: 44px;
- margin-bottom: 20px;
- filter: invert(1);
- mix-blend-mode: screen;
- }
- .footer-brand p {
- font-size: 13px;
- line-height: 1.8;
- font-weight: 300;
- margin-bottom: 24px;
- }
- .footer-col h4 {
- font-family: 'Montserrat', sans-serif;
- font-size: 11px;
- letter-spacing: 2px;
- text-transform: uppercase;
- color: var(--gold);
- margin-bottom: 20px;
- font-weight: 600;
- }
- .footer-col a {
- display: block;
- color: rgba(255,255,255,0.6);
- font-size: 13px;
- margin-bottom: 12px;
- transition: color 0.2s;
- font-weight: 300;
- }
- .footer-col a:hover { color: var(--gold); }
- .footer-col address {
- font-style: normal;
- font-size: 13px;
- line-height: 1.8;
- font-weight: 300;
- }
- .footer-bottom {
- max-width: 1200px;
- margin: 0 auto;
- padding-top: 30px;
- border-top: 1px solid rgba(255,255,255,0.08);
- display: flex;
- justify-content: space-between;
- align-items: center;
- font-size: 12px;
- gap: 20px;
- flex-wrap: wrap;
- }
- .footer-bottom a {
- color: rgba(255,255,255,0.5);
- transition: color 0.2s;
- }
- .footer-bottom a:hover { color: var(--gold); }
- .footer-legal { display: flex; gap: 24px; }
-
- /* ── MOBILE MENU ── */
- .mobile-nav {
- display: none;
- position: fixed;
- inset: 0;
- background: #fff;
- z-index: 2000;
- flex-direction: column;
- padding: 30px 30px;
- overflow-y: auto;
- }
- .mobile-nav.open { display: flex; }
- .mobile-nav-top {
- display: flex;
- justify-content: space-between;
- align-items: center;
- margin-bottom: 40px;
- }
- .mobile-nav-close {
- background: none;
- border: none;
- font-size: 24px;
- cursor: pointer;
- color: var(--navy);
- }
- .mobile-nav a {
- display: block;
- font-size: 24px;
- font-family: 'Cormorant Garamond', serif;
- color: var(--navy);
- padding: 14px 0;
- border-bottom: 1px solid rgba(0,0,0,0.06);
- transition: color 0.2s;
- }
- .mobile-nav a:hover { color: var(--gold); }
-
- /* ── RESPONSIVE ── */
- @media (max-width: 1024px) {
- nav { display: none; }
- .mobile-menu-btn { display: block; }
- .categories-grid { grid-template-columns: repeat(2, 1fr); }
- }
-
- @media (max-width: 768px) {
- .logo-img { height: 32px; }
- .header-inner { padding: 0 16px; }
-.hero { min-height: 70vh; padding: 60px 24px; }
- .section { padding: 70px 24px; }
- .carousel-slide { grid-template-columns: 1fr; min-height: auto; }
- .slide-info { padding: 36px 30px; }
- .slide-info h3 { font-size: 24px; }
- .bespoke-inner { grid-template-columns: 1fr; gap: 50px; }
- .bespoke-section { padding: 80px 24px; }
- .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
- .footer-brand { grid-column: 1 / -1; }
- .footer-bottom { flex-direction: column; text-align: center; }
- }
-
- @media (max-width: 480px) {
- .categories-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
- .carousel-slide { grid-template-columns: 1fr; }
- .slide-img { height: 280px; }
- .footer-grid { grid-template-columns: 1fr; }
- }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manx Crown Diamonds — Redesign Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-@media (max-width: 768px) {
- .logo-img { height: 32px !important; }
- .header-inner { padding: 0 16px !important; }
+/* ── Preview banner ── */
+.proto{background:#0A0A0A;color:#C9A961;font-size:13px;text-align:center;padding:7px 16px;font-family:'Jost',sans-serif;letter-spacing:.03em}
+/* ── Tokens: live-site navy/gold colorway ── */
+:root{
+  --bg:#ffffff;
+  --ink:#2B2D42;
+  --mut:#8D8D8D;
+  --line:#e7e3db;
+  --tile:#F8F6F0;
+  --vel:#2B2D42;
+  --vel2:#3d4060;
+  --gold:#C9A961;
+  --gold2:#A8883F;
+  --ok:#2f6b45;
+  color-scheme:light
 }
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Jost',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(36px,5vw,56px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:22px}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;text-decoration:none;font-weight:500;border-radius:2px;transition:opacity .2s;font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+.btn:hover{opacity:.84}.btn.ghost{background:transparent;color:var(--ink)}.btn.wide{width:100%}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.mut{color:var(--mut)}.price{white-space:nowrap}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#bUploadArea.over{border-color:var(--gold)}
+/* ── Announcement bar ── */
+.ann{background:var(--vel);color:#f3ecd8;font-family:'Jost',sans-serif;font-size:13px;text-align:center;padding:9px 16px;letter-spacing:.04em}
+
+/* ── Header ── */
+header.top{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:76px;position:relative}
+.logo{display:flex;align-items:center;gap:0;text-decoration:none;line-height:1;margin-right:-20px}
+.logo img{height:44px;width:auto;display:block;opacity:.65}
+.links{display:flex;gap:20px;flex-wrap:wrap;position:absolute;left:50%;transform:translateX(-50%)}
+.links a{text-decoration:none;font-size:14px;padding:6px 0;border-bottom:1px solid transparent;letter-spacing:.02em;transition:color .2s,border-color .2s}
+.links a:hover,.links a.on{color:var(--gold);border-color:var(--gold)}
+.tools{margin-left:auto;display:flex;gap:2px}
+.tb{position:relative;width:44px;height:44px;display:grid;place-items:center;background:none;border:0;cursor:pointer;text-decoration:none;color:var(--ink);transition:color .2s}
+.tb:hover{color:var(--gold)}
+.tb b{position:absolute;top:5px;right:3px;min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#fff;font-size:11px;display:grid;place-items:center;padding:0 4px;font-weight:500}
+.tb b:empty{display:none}
+.burger{display:none}
+@media(max-width:1060px){.links{display:none}.burger{display:grid}}
+@media(max-width:420px){.logo img{height:38px}}
+.mnav{position:fixed;inset:0;z-index:60;display:none}
+.mnav.open{display:block}
+.mnav .sh{position:absolute;inset:0;background:rgb(0 0 0/.4)}
+.mnav nav{position:absolute;left:0;top:0;bottom:0;width:min(320px,86vw);background:var(--bg);padding:20px;display:flex;flex-direction:column;overflow:auto}
+.mnav nav a{padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px;font-family:'Cormorant Garamond',serif}
+
+/* ── Hero ── */
+main{min-height:60vh}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);height:calc(100vh - 112px);min-height:520px;overflow:hidden;background:#f8f6f2}
+/* left panel */
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,5vw,80px) clamp(32px,4vw,68px);position:relative;background:#f8f6f2}
+.hero-eyebrow{font-family:'Jost',sans-serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.hero-left h1{font-size:clamp(32px,3.2vw,52px);color:var(--ink);line-height:1.05;font-weight:400;margin:0 0 20px}
+.hero-left .sub{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:36px;font-family:'Jost',sans-serif}
+.hero-left .btn{background:var(--ink);color:#fff;border-color:var(--ink);min-width:160px;align-self:flex-start;font-size:11px;letter-spacing:.14em;padding:14px 28px}
+.hero-left .btn:hover{opacity:.85}
+.hero-creds{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-family:'Jost',sans-serif;display:flex;gap:10px;margin-top:28px;white-space:nowrap;flex-wrap:nowrap;overflow:hidden}
+/* dots */
+.hero-dots{display:flex;gap:8px;margin-top:36px}
+.hero-dots button{width:24px;height:2px;border:0;background:rgba(43,45,66,.25);cursor:pointer;padding:0;position:relative;overflow:hidden;transition:width .3s;border-radius:0}
+.hero-dots button.on{width:40px}
+.hero-dots button.on::after{content:'';position:absolute;left:0;top:0;height:100%;background:var(--vel);animation:dotFill 5s linear forwards}
+@keyframes dotFill{from{width:0}to{width:100%}}
+/* right: conveyor belt */
+.hero-right{position:relative;overflow:hidden;background:#f8f6f2}
+.hero-reel{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.hero-reel.on{opacity:1;pointer-events:auto}
+.hero-strip{display:flex;flex-direction:row;gap:6px;height:100%;animation:scrollLeft 160s linear infinite;flex-shrink:0;width:max-content}
+.hero-strip img{height:100%;aspect-ratio:1/1;object-fit:cover;display:block;flex-shrink:0}
+@keyframes scrollLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero-progress{display:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr;height:auto}.hero-left{padding:32px 20px;min-height:auto}.hero-right{height:65vw;position:relative}}
+
+/* ── Category tiles ── */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cat{text-decoration:none;text-align:center}
+.cat .t{aspect-ratio:1;background:var(--tile);border-radius:50%;overflow:hidden;transition:transform .3s}
+.cat:hover .t{transform:scale(1.03)}
+.cat .t img{width:100%;height:100%;object-fit:cover}
+.cat span{display:block;margin-top:12px;font-size:17px;font-family:'Cormorant Garamond',serif}
+.cat small{display:block;color:var(--mut);font-size:14px}
+@media(max-width:600px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ── Product grid ── */
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.head a{font-size:15px;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}}
+.card{position:relative;transition:transform .32s,box-shadow .32s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,.09)}
+.card .ph{position:relative;display:block;aspect-ratio:4/5;background:var(--tile);overflow:hidden;text-decoration:none}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s,transform .4s}
+.card .ph img.alt{opacity:0}
+.card .ph:hover img.alt{opacity:1}
+.card .ph:hover img.main{opacity:0}
+.card .ph:hover img.main+img{transform:scale(1.04)}
+.tag{position:absolute;left:10px;top:10px;font-size:11px;background:var(--bg);padding:3px 9px;z-index:2;font-family:'Jost',sans-serif;letter-spacing:.06em}
+.heart{position:absolute;right:4px;top:4px;z-index:2;width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.heart.on svg{fill:var(--gold);stroke:var(--gold)}
+.card .nm{display:block;margin-top:10px;text-decoration:none}
+.card .nm strong{display:block;font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:500;color:var(--ink)}
+.card .sub{font-size:14px;color:var(--mut);margin-top:2px}
+
+/* ── Split band ── */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--tile)}
+.split .art{position:relative;min-height:440px;overflow:hidden}
+.split .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .tx{padding:clamp(32px,5vw,80px);align-self:center}
+@media(max-width:760px){.split{grid-template-columns:1fr}.split .art{min-height:300px}}
+.bespoke-grid{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr;gap:3px}
+.bespoke-grid>div{position:relative;min-height:0;overflow:hidden}
+.bespoke-grid>div img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover;display:block}
+.bespoke-grid .bg-main{grid-column:1/-1}
+
+/* ── Values ── */
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.vals svg{width:40px;height:40px;stroke:var(--gold);fill:none;stroke-width:1.3}
+.vals h3{margin-top:20px;font-size:21px}
+.vals p{font-size:14px;line-height:1.75;margin-top:6px}
+@media(max-width:700px){.vals{grid-template-columns:1fr;gap:32px}}
+
+/* ── Reviews ── */
+.revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.rev{padding:36px 32px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);margin:-1px 0 0 -1px}
+.rev .st{color:var(--gold);font-size:11px;letter-spacing:.18em}
+.rev p{margin:0;font-family:'Cormorant Garamond',serif;font-size:clamp(19px,1.5vw,24px);line-height:1.4;font-style:italic;position:relative;padding-left:18px}
+.rev p::before{content:'\201C';position:absolute;left:0;top:-6px;font-size:44px;color:var(--gold);opacity:.55;line-height:1;font-family:'Cormorant Garamond',serif;font-style:normal}
+.rev .rev-attr{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-top:auto}
+@media(max-width:640px){.revs{grid-template-columns:1fr}}
+.note{font-size:13px;color:var(--mut)}
+.acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+
+/* ── Shop / filter ── */
+.shopTop{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:end;padding-block:30px 18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:40px;padding:0 16px;border:1px solid var(--line);background:none;border-radius:20px;cursor:pointer;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;transition:background .2s,border-color .2s}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-block:1px solid var(--line);padding:12px 0;margin-bottom:28px}
+select,.inp{min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);border-radius:2px;font-size:16px}
+textarea.inp{padding:10px 12px;min-height:120px;width:100%}
+.empty{text-align:center;padding:60px 16px}
+.pager{display:flex;align-items:center;justify-content:center;gap:16px;padding:36px 0 8px}
+.crumb{font-size:14px;color:var(--mut);padding-top:22px}
+.crumb a{color:var(--mut)}
+
+/* ── PDP ── */
+.pdp{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);padding-block:20px 60px}
+.gal{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-self:start;position:sticky;top:96px}
+.thumbs{display:flex;flex-direction:column;gap:10px}
+.thumbs button{padding:0;border:2px solid transparent;background:var(--tile);aspect-ratio:1;cursor:pointer;overflow:hidden}
+.thumbs button.on{border-color:var(--gold)}
+.thumbs button img,.main img{width:100%;height:100%;display:block;object-fit:cover}
+.main{aspect-ratio:1;background:var(--tile);overflow:hidden}
+@media(max-width:860px){.pdp{grid-template-columns:1fr}.gal{position:static;grid-template-columns:1fr}.thumbs{flex-direction:row;order:2}.thumbs button{width:64px}}
+.opt{margin-top:20px}
+.opt .l{display:flex;justify-content:space-between;gap:10px;font-size:15px;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-height:44px;padding:0 14px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14px;border-radius:2px;transition:border-color .2s,background .2s}
+.opts button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opts button small{opacity:.7;margin-left:4px}
+.metals button{display:inline-flex;align-items:center;gap:8px}
+.metals i{width:16px;height:16px;border-radius:50%;border:1px solid var(--line)}
+.sizes{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:6px}
+.sizes button{min-height:44px;border:1px solid var(--line);background:none;cursor:pointer;border-radius:2px}
+.sizes button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qty{display:inline-flex;border:1px solid var(--line);align-items:center}
+.qty button{width:40px;height:44px;border:0;background:none;cursor:pointer;font-size:18px}
+.qty span{min-width:28px;text-align:center}
+.lnk{background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;font-size:14px;color:var(--mut)}
+.perks{display:grid;gap:8px;margin-top:22px;font-size:15px}
+.spec{background:var(--tile);padding:14px 16px;margin-top:20px;font-size:15px;display:grid;gap:4px}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";font-size:20px;line-height:1}
+details[open] summary::after{content:"−"}
+details p,details ul{color:var(--mut);margin:.6em 0 0}
+.err{color:#b3123a;font-size:14px;margin-top:6px}
+
+/* ── Basket drawer ── */
+.drawer{position:fixed;inset:0;z-index:70;visibility:hidden}
+.drawer.open{visibility:visible}
+.drawer .sh{position:absolute;inset:0;background:rgb(0 0 0/.42);opacity:0;transition:.25s}
+.drawer.open .sh{opacity:1}
+.drawer aside{position:absolute;right:0;top:0;bottom:0;width:min(440px,100vw);background:var(--bg);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s}
+.drawer.open aside{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dh h3{margin:0}
+.db{flex:1;overflow:auto;padding:8px 20px}
+.df{border-top:1px solid var(--line);padding:16px 20px;display:grid;gap:10px}
+.line{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.line .t{aspect-ratio:1;background:var(--tile);overflow:hidden}
+.line .t img{width:100%;height:100%;object-fit:cover}
+.line .meta{font-size:14px;color:var(--mut)}
+.row{display:flex;justify-content:space-between;gap:12px}
+.row.tot{font-size:18px;font-weight:500;border-top:1px solid var(--line);padding-top:10px}
+.modal{position:fixed;inset:0;z-index:80;display:none;place-items:center;padding:16px}
+.modal.open{display:grid}
+.modal .sh{position:absolute;inset:0;background:rgb(0 0 0/.45)}
+.modal .box{position:relative;background:var(--bg);width:min(640px,100%);max-height:86vh;overflow:auto;padding:28px}
+.x{position:absolute;right:8px;top:8px}
+.sbox{position:fixed;inset:0 0 auto;z-index:75;background:var(--bg);border-bottom:1px solid var(--line);padding:18px 0 26px;display:none;box-shadow:0 10px 30px rgb(0 0 0/.08);max-height:90vh;overflow:auto}
+.sbox.open{display:block}
+.sbox input{width:100%;font-size:22px;border:0;border-bottom:1px solid var(--ink);padding:10px 0;background:none;font-family:'Cormorant Garamond',serif}
+.sbox input:focus{outline:none}
+.sres{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:18px}
+.sres a{text-decoration:none;font-size:14px}
+.sres .t{aspect-ratio:1;background:var(--tile);margin-bottom:6px;overflow:hidden}
+.sres .t img{width:100%;height:100%;object-fit:cover}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:12px 20px;z-index:90;opacity:0;transition:.3s;font-size:15px;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+td.n,th.n{text-align:right}
+
+/* ── Checkout ── */
+.co{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);padding-block:30px 70px}
+.sum{background:var(--tile);padding:24px;align-self:start;position:sticky;top:96px;display:grid;gap:10px}
+@media(max-width:860px){.co{grid-template-columns:1fr}.sum{position:static;order:-1}}
+.steps{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;margin-bottom:24px}
+.steps span{color:var(--mut)}.steps span.on{color:var(--ink);border-bottom:1px solid var(--ink)}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fg .f2{grid-column:1/-1}
+.fg label{display:grid;gap:4px;font-size:14px}
+.fg .inp,.fg select{width:100%}
+@media(max-width:560px){.fg{grid-template-columns:1fr}}
+.radio{display:flex;gap:14px;align-items:center;border:1px solid var(--line);padding:14px 16px;cursor:pointer;margin-bottom:10px}
+.radio:has(input:checked){border-color:var(--ink)}
+.radio input{width:18px;height:18px;accent-color:var(--ink)}
+.radio .grow{flex:1}
+.twocol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+@media(max-width:760px){.twocol{grid-template-columns:1fr}}
+.proc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.proc div{border-top:2px solid var(--gold);padding-top:16px}
+.proc .pimg{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;margin-bottom:20px}
+@media(max-width:700px){.proc{grid-template-columns:1fr}}
+.ok{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;margin-bottom:16px}
+
+/* ── Footer ── */
+footer{background:var(--vel);color:#f3ecd8;margin-top:40px;font-size:15px;font-family:'Jost',sans-serif}
+footer .logo img{height:60px;filter:invert(1);mix-blend-mode:screen}
+.fgrid{display:grid;grid-template-columns:2fr repeat(3,minmax(0,1fr));gap:28px}
+.fgrid h4{font-weight:500;margin:0 0 10px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#f3ecd8}
+.fgrid a{display:block;text-decoration:none;color:rgba(243,236,216,.75);padding:4px 0;font-size:14px}
+.fgrid a:hover{color:#fff}
+.fb{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:rgba(243,236,216,.6);font-size:13px}
+@media(max-width:760px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
+#stk{position:fixed;bottom:0;left:0;right:0;background:#FAF8F4;border-top:1px solid var(--gold);padding:12px 20px;z-index:200;display:none;align-items:center;gap:16px;box-shadow:0 -4px 24px rgba(43,45,66,.1)}
+#stk.vis{display:flex}
+#stk .si{flex:1;min-width:0;overflow:hidden}
+#stk .sn{display:block;font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:500;color:var(--vel);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stk .sc{display:block;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px;letter-spacing:.02em}
+#stk .sp{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold);white-space:nowrap;flex-shrink:0;font-weight:400}
+#stk .btn{flex-shrink:0;padding:10px 22px;font-size:14px}
+#waBtn{display:flex;position:fixed;bottom:20px;right:16px;width:52px;height:52px;border-radius:50%;background:#25D366;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:201;transition:bottom .2s ease;border:none;cursor:pointer;text-decoration:none}
+#waBtn svg{width:28px;height:28px;fill:#fff}
+.drawer.open~#waBtn,.modal.open~#waBtn,.mnav.open~#waBtn{display:none}
+.drawer.open~#stk{display:none!important}
+.chk-grid{display:grid;grid-template-columns:1fr 340px;gap:48px;margin-top:32px;align-items:start}
+.bsk-grid{display:grid;grid-template-columns:1fr 340px;gap:40px;margin-top:32px;align-items:start}
+.co-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(min-width:769px){.ord-sum{position:sticky;top:100px}}
+@media(max-width:768px){.chk-grid,.bsk-grid{grid-template-columns:1fr}.co-form{grid-template-columns:1fr}.chk-grid .ord-sum{order:-1}}
 </style>
-<!-- logo-mobile-fix -->
-<link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
 
-<!-- Mobile Nav -->
-<div class="ann">Free insured delivery on every piece &middot; IGI certified lab-grown diamonds as standard</div>
-<div class="mobile-nav" id="mobileNav">
- <div class="mobile-nav-top">
-  <a href="index.html" class="logo"><svg viewBox="0 0 48 38" width="34" height="27" aria-hidden="true"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c977"/><stop offset="1" stop-color="#a87d2c"/></linearGradient></defs><path d="M4 30 2 9l12 9 10-15 10 15 12-9-2 21z" fill="url(#hcg)"/><rect x="4" y="32" width="40" height="4" rx="1" fill="url(#hcg)"/><circle cx="2" cy="8" r="2.4" fill="#e9c977"/><circle cx="24" cy="3" r="2.6" fill="#e9c977"/><circle cx="46" cy="8" r="2.4" fill="#e9c977"/><path d="M24 15l4 5-4 6-4-6z" fill="#fff" opacity=".85"/></svg><span><span class="logo-word">MANX CROWN</span><span class="logo-sub">DIAMONDS</span></span></a>
-  <button class="mobile-nav-close" onclick="closeMobileNav()">&#x2715;</button>
- </div>
- <a href="index.html">Home</a>
- <a href="diamond-rings.html">Rings</a>
- <a href="website/earrings.html">Earrings</a>
- <a href="website/bracelets.html">Bracelets</a>
- <a href="website/necklaces.html">Necklaces</a>
- <a href="watches.html">Watches</a>
- <a href="bespoke-request.html">Bespoke</a>
- <a href="website/about.html">About</a>
- <a href="website/contact.html">Contact</a>
-</div>
-<header class="site-header">
- <div class="header-inner">
-  <button class="mobile-menu-btn" onclick="openMobileNav()">&#9776;</button>
-  <a href="index.html" class="logo"><svg viewBox="0 0 48 38" width="34" height="27" aria-hidden="true"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c977"/><stop offset="1" stop-color="#a87d2c"/></linearGradient></defs><path d="M4 30 2 9l12 9 10-15 10 15 12-9-2 21z" fill="url(#hcg)"/><rect x="4" y="32" width="40" height="4" rx="1" fill="url(#hcg)"/><circle cx="2" cy="8" r="2.4" fill="#e9c977"/><circle cx="24" cy="3" r="2.6" fill="#e9c977"/><circle cx="46" cy="8" r="2.4" fill="#e9c977"/><path d="M24 15l4 5-4 6-4-6z" fill="#fff" opacity=".85"/></svg><span><span class="logo-word">MANX CROWN</span><span class="logo-sub">DIAMONDS</span></span></a>
-  <nav class="header-nav">
-   <ul>
-    <li><a href="diamond-rings.html">Rings</a></li>
-    <li class="has-dropdown"><a href="#">Jewellery</a>
-     <div class="dropdown-panel">
-      <a href="website/earrings.html">Earrings</a>
-      <a href="website/bracelets.html">Bracelets</a>
-      <a href="website/necklaces.html">Necklaces</a>
-     </div>
-    </li>
-    <li><a href="watches.html">Watches</a></li>
-    <li><a href="bespoke-request.html">Bespoke</a></li>
-    <li><a href="website/about.html">About</a></li>
-    <li><a href="website/contact.html">Contact</a></li>
-   </ul>
+<div class="proto">Design preview — not live. Prices and content match the current website.</div>
+<div class="ann">Fully insured delivery on every piece &middot; IGI &amp; GIA certified lab-grown diamonds as standard</div>
+<header class="top">
+ <div class="wrap nav">
+  <button class="tb burger" id="burger" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  <a class="logo" href="#home" aria-label="Manx Crown Diamonds home"><img src="images/logo-mcd.jpg" alt="Manx Crown Diamonds"></a>
+  <nav class="links" id="links">
+   <a href="#shop-rings">Rings</a>
+   <a href="#shop-earrings">Earrings</a>
+   <a href="#shop-bracelets">Bracelets</a>
+   <a href="#shop-necklaces">Necklaces</a>
+   <a href="#watches">Watches</a>
+   <a href="#bespoke">Bespoke</a>
+   <a href="#about">About</a>
   </nav>
-  <div class="header-tools">
-   <a href="basket.html" class="cart-link tb" aria-label="Basket"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b class="cart-badge" id="basketCount"></b></a>
+  <div class="tools">
+   <button class="tb" id="searchBtn" aria-label="Search"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+   <a class="tb" href="#wishlist" aria-label="Wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg><b id="wc"></b></a>
+   <button class="tb" id="bagBtn" aria-label="Basket"><svg class="ic" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="bc"></b></button>
   </div>
  </div>
 </header>
-<script>(function(){var b=JSON.parse(localStorage.getItem('mcdBasket')||'[]');var e=document.getElementById('basketCount');if(e){e.textContent=b.length;e.style.display=b.length>0?'flex':'none';}})();
-function openMobileNav(){document.getElementById('mobileNav').classList.add('open');}
-function closeMobileNav(){document.getElementById('mobileNav').classList.remove('open');}</script>
+<div class="mnav" id="mnav"><div class="sh" data-close></div><nav>
+ <a href="#shop-rings">Rings</a>
+ <a href="#shop-earrings">Earrings</a>
+ <a href="#shop-bracelets">Bracelets</a>
+ <a href="#shop-necklaces">Necklaces</a>
+ <a href="#watches">Watches</a>
+ <a href="#bespoke">Bespoke</a>
+ <a href="#about">Our story</a>
+ <a href="#contact">Contact</a>
+</nav></div>
 
-<!-- Hero -->
-<section class="hero">
- <img src="images/logo-mcd.jpg" alt="" class="hero-bg-logo" id="heroBgLogo" aria-hidden="true">
- <div class="hero-content">
- <div class="hero-eyebrow">Isle of Man</div>
- <h1>Manx Crown Diamonds</h1>
- <p class="hero-subtitle">Handcrafted luxury jewellery for life's most precious moments</p>
- <div class="hero-categories">
- <a href="diamond-rings.html" class="hero-cat">
- <span class="hero-cat-label">Rings</span>
- <div class="hero-cat-img"><img src="images/oval-diamondmelee.jpg" alt="Rings" loading="lazy"></div>
- </a>
- <a href="website/earrings.html" class="hero-cat">
- <span class="hero-cat-label">Earrings</span>
- <div class="hero-cat-img"><img src="images/diamond-studs.jpg" alt="Earrings" loading="lazy"></div>
- </a>
- <a href="website/bracelets.html" class="hero-cat">
- <span class="hero-cat-label">Bracelets</span>
- <div class="hero-cat-img"><img src="images/cuban-bracelet.jpg" alt="Bracelets" loading="lazy"></div>
- </a>
- <a href="website/necklaces.html" class="hero-cat">
- <span class="hero-cat-label">Necklaces</span>
- <div class="hero-cat-img"><img src="images/pear-necklace.png" alt="Necklaces" loading="lazy"></div>
- </a>
- </div>
- </div>
-</section>
+<main id="app"></main>
 
-<!-- Featured Collection Carousel -->
-<section class="section carousel-section">
- <div class="section-header" style="padding-bottom: 30px;">
- <div class="eyebrow">Featured Pieces</div>
- <h2>Our Collection</h2>
- </div>
-
- <div class="carousel-outer">
- <div class="carousel-track-wrap">
- <div class="carousel-track" id="carouselTrack">
-
- <!-- Slide 1: Princess Cut Ring -->
- <div class="carousel-slide">
- <div class="slide-img">
- <img src="images/princess-gold1.jpg" alt="Princess Gold Diamond Ring">
- </div>
- <div class="slide-info">
- <div class="slide-cat">Diamond Ring</div>
- <h3>Princess Gold Diamond Ring</h3>
- <p>Elegant princess-cut diamond set in 18k gold</p>
- <div class="slide-price">From £1,350</div>
- <a href="princess-gold-ring.html" class="btn">Configure Your Ring</a>
- </div>
- </div>
-
- <!-- Slide 2: Earrings -->
- <div class="carousel-slide">
- <div class="slide-img">
- <img src="images/earrings-link.jpg" alt="Diamond Link Drop Earrings">
- </div>
- <div class="slide-info">
- <div class="slide-cat">Fine Earrings</div>
- <h3>Diamond Link Drop Earrings</h3>
- <p>Sculptural white gold paper-link drops set with diamond-pavé connectors. A contemporary statement piece that catches every light.</p>
- <div class="slide-price">From £275</div>
- <a href="earrings-link.html" class="btn">Configure Your Earrings</a>
- </div>
- </div>
-
- <!-- Slide 3: Bracelet -->
- <div class="carousel-slide">
- <div class="slide-img">
- <img src="images/bracelet-cuban.jpg" alt="Diamond Cuban Link Bracelet">
- </div>
- <div class="slide-info">
- <div class="slide-cat">Bracelets</div>
- <h3>Diamond Cuban Link Bracelet</h3>
- <p>Every curb link encrusted with brilliant-cut diamonds set in white gold. Bold, breathtaking luxury for the wrist.</p>
- <div class="slide-price">From £300</div>
- <a href="cuban-diamond-bracelet.html" class="btn">Configure Your Bracelet</a>
- </div>
- </div>
-
- <!-- Slide 4: Necklace -->
- <div class="carousel-slide">
- <div class="slide-img">
- <img src="images/necklace-initial.jpg" alt="Diamond Initial Necklace">
- </div>
- <div class="slide-info">
- <div class="slide-cat">Necklaces</div>
- <h3>Diamond Initial Necklace</h3>
- <p>A personal touch in diamonds. Your initial — or a loved one's — set in brilliant-cut stones on a delicate white gold chain.</p>
- <div class="slide-price">From £300</div>
- <a href="initial-necklace.html" class="btn">Configure Your Necklace</a>
- </div>
- </div>
-
- <!-- Slide 5: Cushion Cut Ring -->
- <div class="carousel-slide">
- <div class="slide-img">
- <img src="images/ring-cushion.jpg" alt="Cushion Cut Diamond Ring">
- </div>
- <div class="slide-info">
- <div class="slide-cat">Engagement Ring</div>
- <h3>Cushion Cut Solitaire</h3>
- <p>A generous cushion-cut diamond with exceptional fire, held in a classic four-claw yellow gold band with platinum setting.</p>
- <div class="slide-price">From £1,350</div>
- <a href="cushion-solitaire.html" class="btn">Configure Your Ring</a>
- </div>
- </div>
-
- </div>
- </div>
-
- <div class="carousel-nav">
- <button class="carousel-arrow" onclick="moveCarousel(-1)" aria-label="Previous">&#8592;</button>
- <div class="carousel-dots" id="carouselDots"></div>
- <button class="carousel-arrow" onclick="moveCarousel(1)" aria-label="Next">&#8594;</button>
- </div>
- </div>
-</section>
-
-<!-- Browse by Category -->
-<section class="section section-light">
- <div class="section-header">
- <div class="eyebrow">Browse</div>
- <h2>Shop by Category</h2>
- <p>Explore our full range of handcrafted diamond jewellery</p>
- </div>
- <div class="categories-grid">
- <a href="diamond-rings.html" class="category-card">
- <div class="category-card-img"><img src="images/ring-cushion.jpg" alt="Rings" loading="lazy"></div>
- <div class="category-card-text">
- <h3>Rings</h3>
- <p>Engagement &amp; Bands</p>
- </div>
- </a>
- <a href="website/earrings.html" class="category-card">
- <div class="category-card-img"><img src="images/hoop-earrings.jpg" alt="Earrings" loading="lazy"></div>
- <div class="category-card-text">
- <h3>Earrings</h3>
- <p>Studs &amp; Drops</p>
- </div>
- </a>
- <a href="website/bracelets.html" class="category-card">
- <div class="category-card-img"><img src="images/three-bracelet.jpg" alt="Bracelets" loading="lazy"></div>
- <div class="category-card-text">
- <h3>Bracelets</h3>
- <p>Diamond &amp; Gold</p>
- </div>
- </a>
- <a href="website/necklaces.html" class="category-card">
- <div class="category-card-img"><img src="images/love-necklace.jpg" alt="Necklaces" loading="lazy"></div>
- <div class="category-card-text">
- <h3>Necklaces</h3>
- <p>Pendants &amp; Chains</p>
- </div>
- </a>
- </div>
-</section>
-
-<!-- Testimonials Section -->
-<style>
-@media (max-width: 900px) { .reviews-grid { grid-template-columns: 1fr !important; } }
-@media (max-width: 1100px) and (min-width: 901px) { .reviews-grid { grid-template-columns: 1fr 1fr !important; } }
-</style>
-<section style="background:#fff;padding:80px 40px;">
-  <div style="max-width:1100px;margin:0 auto;">
-    <div style="text-align:center;margin-bottom:50px;">
-      <div style="font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#C9A961;margin-bottom:12px;">Customer Stories</div>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;color:#2B2D42;">What Our Clients Say</h2>
-    </div>
-    <div class="reviews-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;">
-
-      <!-- Review 1: Alice -->
-      <div style="border:1px solid rgba(201,169,97,0.2);padding:40px;position:relative;">
-        <div style="font-size:52px;font-family:'Cormorant Garamond',serif;color:rgba(201,169,97,0.25);line-height:1;position:absolute;top:20px;left:28px;">&ldquo;</div>
-        <p style="font-family:'Montserrat',sans-serif;font-size:14px;line-height:1.9;color:#555;margin-bottom:28px;padding-top:18px;">I went to Andy to help design my wedding band — he took a couple of my ideas and gave his honest opinion which we went back and forth with before I decided on the final piece. I was very particular about it matching the diamonds in my engagement ring and he took the time and effort to make sure that it was perfect. Highly recommend for a beautiful, unique, personal piece.</p>
-        <div style="display:flex;align-items:center;gap:14px;">
-          <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#C9A961,#B89852);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:18px;color:#fff;flex-shrink:0;">A</div>
-          <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:600;color:#2B2D42;">Alice</div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:11px;color:#C9A961;letter-spacing:1px;text-transform:uppercase;">Wedding Band Commission</div>
-          </div>
-          <div style="margin-left:auto;color:#C9A961;font-size:15px;">★★★★★</div>
-        </div>
-      </div>
-
-      <!-- Review 3: Anne Marie -->
-      <div style="border:1px solid rgba(201,169,97,0.2);padding:40px;position:relative;">
-        <div style="font-size:52px;font-family:'Cormorant Garamond',serif;color:rgba(201,169,97,0.25);line-height:1;position:absolute;top:20px;left:28px;">&ldquo;</div>
-        <p style="font-family:'Montserrat',sans-serif;font-size:14px;line-height:1.9;color:#555;margin-bottom:28px;padding-top:18px;">100% recommend Andy. Professional service and delivered to your door. I absolutely love my ring, thank you!</p>
-        <div style="display:flex;align-items:center;gap:14px;">
-          <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#C9A961,#d4b870);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:18px;color:#fff;flex-shrink:0;">AM</div>
-          <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:600;color:#2B2D42;">Anne Marie</div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:11px;color:#C9A961;letter-spacing:1px;text-transform:uppercase;">Diamond Ring</div>
-          </div>
-          <div style="margin-left:auto;color:#C9A961;font-size:15px;">★★★★★</div>
-        </div>
-      </div>
-
-      <!-- Review 4: Sam -->
-      <div style="border:1px solid rgba(201,169,97,0.2);padding:40px;position:relative;">
-        <div style="font-size:52px;font-family:'Cormorant Garamond',serif;color:rgba(201,169,97,0.25);line-height:1;position:absolute;top:20px;left:28px;">&ldquo;</div>
-        <p style="font-family:'Montserrat',sans-serif;font-size:14px;line-height:1.9;color:#555;margin-bottom:28px;padding-top:18px;">My dream ring made to the highest quality with excellent customer service. Andy was a pleasure to deal with and guided me through the purchase process smoothly. I would highly recommend Manx Crown Diamonds for both the quality of their products and the customer service. I will be back!</p>
-        <div style="display:flex;align-items:center;gap:14px;">
-          <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#2B2D42,#3d4060);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:18px;color:#fff;flex-shrink:0;">S</div>
-          <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:600;color:#2B2D42;">Sam</div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:11px;color:#C9A961;letter-spacing:1px;text-transform:uppercase;">Bespoke Ring</div>
-          </div>
-          <div style="margin-left:auto;color:#C9A961;font-size:15px;">★★★★★</div>
-        </div>
-      </div>
-
-      <!-- Review 2: Sean -->
-      <div style="border:1px solid rgba(201,169,97,0.2);padding:40px;position:relative;">
-        <div style="font-size:52px;font-family:'Cormorant Garamond',serif;color:rgba(201,169,97,0.25);line-height:1;position:absolute;top:20px;left:28px;">&ldquo;</div>
-        <p style="font-family:'Montserrat',sans-serif;font-size:14px;line-height:1.9;color:#555;margin-bottom:28px;padding-top:18px;">I contacted Andy looking for a bespoke engagement ring and from the very beginning he was brilliant. I had a rough idea of what I wanted, and he helped me bring it all together. Andy was always really helpful, responsive and patient — nothing was ever too much trouble. The finished ring was absolutely stunning and, most importantly, my fiancée absolutely loves it. The whole process from start to finish was completely stress-free.</p>
-        <div style="display:flex;align-items:center;gap:14px;">
-          <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#2B2D42,#3d4060);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:18px;color:#fff;flex-shrink:0;">S</div>
-          <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:13px;font-weight:600;color:#2B2D42;">Sean</div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:11px;color:#C9A961;letter-spacing:1px;text-transform:uppercase;">Bespoke Engagement Ring</div>
-          </div>
-          <div style="margin-left:auto;color:#C9A961;font-size:15px;">★★★★★</div>
-        </div>
-      </div>
-
-    </div>
+<footer><div class="wrap band">
+ <div class="fgrid">
+  <div>
+   <a class="logo" href="#home"><img src="images/logo-mcd.jpg" alt="Manx Crown Diamonds"></a>
+   <p style="max-width:26em;color:rgba(243,236,216,.75);margin-top:16px;font-size:14px;line-height:1.6">Handcrafted luxury jewellery for life's most precious moments, made to order and delivered fully insured.</p>
+   <p style="color:rgba(243,236,216,.75);font-size:14px;margin-top:12px">+44 7624 368505<br>andy@manxcrowndiamonds.com</p>
   </div>
-</section>
-
-<!-- Bespoke Section -->
-<section class="bespoke-section">
- <div class="bespoke-inner">
- <div class="bespoke-text">
- <div class="eyebrow bespoke-eyebrow">Exclusive Creations</div>
- <h2>Bespoke Jewellery Design</h2>
- <p>On the Isle of Man, we craft truly one-of-a-kind pieces that reflect your unique story. Our master artisans work closely with you to transform your vision into breathtaking reality.</p>
- <p>From initial sketch to final polish, every detail is meticulously considered, every stone carefully selected, and every setting precisely crafted to create an heirloom that transcends time.</p>
- <p>Using only the finest IGI and GIA certified diamonds and precious metals, we create jewellery as extraordinary as the moments they celebrate.</p>
- <a href="bespoke-request.html" class="btn">Start Your Bespoke Journey</a>
- </div>
-
- <div class="bespoke-gallery">
- <div class="bespoke-img full-width">
- <img src="images/pink-ring.jpg" alt="Bespoke Pink Diamond Ring">
- </div>
- <div class="bespoke-img half">
- <img src="images/three-legs.jpg" alt="Isle of Man Bespoke Commission">
- </div>
- <div class="bespoke-img half">
- <img src="images/gold-rope.jpg" alt="Bespoke Gold Rope Chain">
- </div>
- </div>
- </div>
-</section>
-
-<!-- Footer -->
-<footer class="site-footer">
- <div class="footer-inner">
-  <div class="footer-grid">
-   <div class="footer-brand">
-    <a href="index.html" class="logo"><svg viewBox="0 0 48 38" width="34" height="27" aria-hidden="true"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c977"/><stop offset="1" stop-color="#a87d2c"/></linearGradient></defs><path d="M4 30 2 9l12 9 10-15 10 15 12-9-2 21z" fill="url(#hcg)"/><rect x="4" y="32" width="40" height="4" rx="1" fill="url(#hcg)"/><circle cx="2" cy="8" r="2.4" fill="#e9c977"/><circle cx="24" cy="3" r="2.6" fill="#e9c977"/><circle cx="46" cy="8" r="2.4" fill="#e9c977"/><path d="M24 15l4 5-4 6-4-6z" fill="#fff" opacity=".85"/></svg><span><span class="logo-word">MANX CROWN</span><span class="logo-sub">DIAMONDS</span></span></a>
-    <p>Handcrafted luxury jewellery for life's most precious moments, made to order on the Isle of Man.</p>
-    <p><a href="tel:+447624368505">+44 7624 368505</a><br><a href="mailto:andy@manxcrowndiamonds.com">andy@manxcrowndiamonds.com</a></p>
-   </div>
-   <div class="footer-col"><h4>Collections</h4>
-    <a href="diamond-rings.html">Rings</a>
-    <a href="website/earrings.html">Earrings</a>
-    <a href="website/bracelets.html">Bracelets</a>
-    <a href="website/necklaces.html">Necklaces</a>
-    <a href="watches.html">Watches</a>
-   </div>
-   <div class="footer-col"><h4>Service</h4>
-    <a href="bespoke-request.html">Bespoke design</a>
-    <a href="terms.html">Delivery &amp; returns</a>
-    <a href="terms.html">Ring sizes</a>
-    <a href="terms.html">Certification</a>
-   </div>
-   <div class="footer-col"><h4>About</h4>
-    <a href="website/about.html">Our story</a>
-    <a href="website/contact.html">Contact</a>
-    <a href="terms.html">Terms &amp; Conditions</a>
-    <a href="privacy-policy.html">Privacy Policy</a>
-   </div>
+  <div>
+   <h4>Collections</h4>
+   <a href="#shop-rings">Rings</a>
+   <a href="#shop-earrings">Earrings</a>
+   <a href="#shop-bracelets">Bracelets</a>
+   <a href="#shop-necklaces">Necklaces</a>
+   <a href="#watches">Watches</a>
   </div>
-  <div class="footer-bottom">
-   <span>&copy; 2025 Manx Crown Diamonds, Isle of Man. All rights reserved.</span>
-   <span><a href="terms.html">Terms</a> &middot; <a href="privacy-policy.html">Privacy</a></span>
+  <div>
+   <h4>Service</h4>
+   <a href="#bespoke">Bespoke design</a>
+   <a href="#help">Delivery &amp; returns</a>
+   <a href="#help">Ring sizes</a>
+   <a href="#help">Certification</a>
+  </div>
+  <div>
+   <h4>About</h4>
+   <a href="#about">Our story</a>
+   <a href="#contact">Contact</a>
+   <a href="#terms">Terms &amp; Conditions</a>
+   <a href="#privacy">Privacy Policy</a>
   </div>
  </div>
-</footer>
+ <div class="fb">
+  <span>&copy; 2026 Manx Crown Diamonds, Isle of Man</span>
+  <span style="font-size:12px;opacity:.7">Preview — not the live site</span>
+ </div>
+</div></footer>
+
+<div class="drawer" id="bag"><div class="sh" data-close></div><aside aria-label="Your basket">
+ <div class="dh"><h3>Your Basket</h3><button class="tb" data-close aria-label="Close"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="db" id="bagBody"></div><div class="df" id="bagFoot"></div>
+</aside></div>
+<div class="sbox" id="sbox"><div class="wrap">
+ <div style="display:flex;gap:10px;align-items:center"><input id="q" placeholder="Search solitaire, oval, Three Legs…" aria-label="Search" autocomplete="off"><button class="tb" id="sclose" aria-label="Close search"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div id="sres" class="sres"></div>
+</div></div>
+<div class="modal" id="modal"><div class="sh" data-close></div><div class="box" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+<div id="stk" aria-hidden="true">
+ <div class="si"><span class="sn" id="stkName"></span><span class="sc" id="stkChoices"></span></div>
+ <span class="sp" id="stkPrice"></span>
+ <button class="btn" id="stkAdd">Add to basket</button>
+</div>
+<a id="waBtn" href="https://wa.me/447624368505?text=Hello%21%20I%27d%20love%20to%20find%20out%20more%20about%20a%20piece%20from%20Manx%20Crown%20Diamonds." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
 
 <script>
- // ── Carousel ──
- const track = document.getElementById('carouselTrack');
- const slides = track.querySelectorAll('.carousel-slide');
- const dotsContainer = document.getElementById('carouselDots');
- let current = 0;
- let autoTimer;
+{
+/* ── Photo map: product id → [main, alt1, alt2] in images/ folder ── */
+const PHOTOS={
+ 'diamond-solitaire': ['diamond-solitaire.jpg','diamond-solitaire2.jpg','diamond-solitaire3.jpg'],
+ 'oval-solitaire':    ['oval-solitaire.jpg','oval-solitaire2.jpg','oval-solitaire3.jpg'],
+ 'cushion-solitaire': ['ring-cushion.jpg','ring-cushion2.jpg','ring-cushion3.jpg'],
+ 'princess-gold':     ['princess-gold1.jpg','princess-gold2.jpg','princess-gold3.jpg'],
+ 'radiant-gold':      ['radiant-gold1.jpg','radiant-gold2.jpg','radiant-gold3.jpg'],
+ 'elongated-cushion': ['elongated-cushion.jpg','elongated-cushion2.jpg','elongated-cushion3.jpg'],
+ 'emerald-cut':       ['emerald-ring.jpg','emerald-ring2.jpg','emerald-ring3.jpg'],
+ 'pink-diamond':      ['pink-diamond.jpg','pink-diamond2.jpg','pink-diamond3.jpg'],
+ 'princess-trilogy':  ['princess-trilogy1.jpg','princess-trilogy2.jpg','princess-trilogy3.jpg'],
+ 'trilogy-round':     ['trilogy-round.jpg','trilogy-round2.jpg','trilogy-round3.jpg'],
+ 'oval-melee':        ['oval-diamondmelee.jpg','oval-diamondmelee2.jpg','oval-diamondmelee3.jpg'],
+ 'shoulder-diamond-ring':['shoulder-diamond-ring.jpg','shoulder-diamond-ring2.jpg','shoulder-diamond-ring3.jpg'],
+ 'radiant-baguette':  ['radiant-bagguette.jpg','radiant-bagguette2.jpg','radiant-bagguette3.jpg'],
+ 'gold-melee':        ['gold-melee.jpg','gold-melee2.jpg','gold-melee3.jpg'],
+ 'baguette-eternity': ['bagguette-band.jpg','bagguette-band2.jpg','bagguette-band3.jpg'],
+ 'princess-band':     ['princess-band.jpg','princess-band2.jpg','princess-band3.jpg'],
+ 'diamond-band':      ['diamond-band.jpg','diamond-band2.jpg','diamond-band3.jpg'],
+ 'diamond-studs':     ['diamond-studs.jpg','diamond-studs2.jpg','diamond-studs3.jpg'],
+ 'link-drops':        ['earrings-link.jpg','earrings-link2.jpg','earrings-link3.jpg'],
+ 'diamond-hoops':     ['hoop-earrings.jpg','hoop-earrings2.jpg','hoop-earrings3.jpg'],
+ 'moissanite-drops':  ['gold-diamondearrings2.jpg','gold-diamondearrings.jpg','gold-diamondearrings3.jpg'],
+ 'three-legs-earrings':['three-legs-earrings.png'],
+ 'double-heart-drops':['double-heart-drops2.jpg','double-heart-drops.jpg','double-heart-drops3.jpg'],
+ 'cuban-diamond-bracelet': ['cuban-diamond.jpg','cuban-diamond2.jpg','cuban-diamond3.jpg'],
+ 'three-legs-bracelet':    ['three-bracelet.jpg','three-bracelet2.jpg','three-bracelet3.jpg'],
+ 'diamond-bangle':    ['diamond-bangal.jpg','diamond-bangal2.jpg','diamond-bangal3.jpg'],
+ 'cuban-bracelet':    ['cuban-bracelet.jpg','cuban-bracelet2.jpg','cuban-bracelet3.jpg'],
+ 'initial-necklace':  ['initial-necklace.jpg','initial-necklace2.jpg','initial-necklace3.jpg'],
+ 'three-legs-necklace':['three-legs.jpg','three-legs2.jpg','three-legs3.jpg'],
+ 'love-necklace':     ['love-necklace.jpg','love-necklace2.jpg','love-necklace3.jpg'],
+ 'pear-necklace':     ['pear-necklace.png','pear-necklace2.png','Pear-necklace3.jpg'],
+ 'diamond-station-necklace':['diamond-station-necklace2.jpg','diamond-station-necklace3.jpg','diamond-station-necklace.jpg'],
+ 'rope-necklace':     ['gold-rope.jpg','gold-rope2.jpg','gold-rope3.jpg'],
+ 'cuban-chain':       ['cuban-chain.jpg','cuban-chain2.jpg','cuban-chain3.jpg'],
+ 'silver-clover':     ['clover-necklace.jpg','clover-necklace2.jpg','clover-necklace3.jpg'],
+ 'silver-eternity':   ['eternity-necklace.jpg','eternity-necklace2.jpg','eternity-necklace3.jpg'],
+ 'silver-heart':      ['heart-necklace.jpg','heart-necklace2.jpg','heart-necklace3.jpg'],
+ /* Page 2 rings */
+ 'gold-trilogy':      ['gold-trilogy.jpg','gold-trilogy2.jpg','gold-trilogy3.jpg'],
+ 'melee-diamond':     ['melee-diamondring.jpg','melee-diamondring2.jpg','melee-diamondring3.jpg'],
+ 'twist-band':        ['twist-band.jpg','twist-band2.jpg','twist-band3.jpg'],
+ 'intertwined-eternity':['intertwined-eternity.jpg','intertwined-eternity2.jpg','intertwined-eternity3.jpg'],
+ 'wishbone-band':     ['wishbone-band.jpg','wishbone-band2.jpg','wishbone-band3.jpg'],
+ 'hawaiian-diamond':  ['hawaiian-diamondring.jpg','hawaiian-diamondring2.jpg','hawaiian-diamondring3.jpg'],
+ 'alexandrite-trilogy':['alexandrite-trilogy.jpg','alexandrite-trilogy2.jpg','alexandrite-trilogy3.jpg'],
+ 'gold-cluster':      ['gold-cluster.jpg','gold-cluster2.jpg','gold-cluster3.jpg'],
+ 'hawaiian-ring':     ['hawian-ring.jpg','hawian-ring2.jpg','hawian-ring3.jpg'],
+ 'melee-band':        ['melee-band.jpg','melee-band2.jpg','melee-band3.jpg'],
+ 'trilogy-ring':      ['trilogy.jpg','trilogy2.jpg','trilogy3.jpg'],
+ 'eternity-diamond':  ['eternity-diamond.jpg','eternity-diamond2.jpg','eternity-diamond3.jpg'],
+ 'emerald-trilogy':   ['emerald-trilogy.jpg','emerald-trilogy2.jpg','emerald-trilogy3.jpg'],
+ 'gold-celtic':       ['gold-celtic.jpg','gold-celtic2.jpg','gold-celtic3.jpg'],
+};
 
- // Build dots
- slides.forEach((_, i) => {
- const dot = document.createElement('button');
- dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
- dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
- dot.onclick = () => goTo(i);
- dotsContainer.appendChild(dot);
- });
+function photo(id,v){const f=PHOTOS[id];if(!f)return null;return 'images/'+(f[Math.min(v||0,f.length-1)]);}
 
- function goTo(index) {
- current = (index + slides.length) % slides.length;
- track.style.transform = `translateX(-${current * 100}%)`;
- document.querySelectorAll('.carousel-dot').forEach((d, i) => {
- d.classList.toggle('active', i === current);
- });
+/* ── Products — real names, descriptions and prices from the live site ── */
+const P=[
+ ['diamond-solitaire','Diamond Solitaire Ring','rings','sol:round','dia','white',1450,'eng best','A classic round brilliant-cut lab-grown diamond solitaire set in your choice of precious metal. Timeless, elegant and IGI certified — the perfect engagement or dress ring.'],
+ ['oval-solitaire','Oval Solitaire Diamond Ring','rings','sol:oval','dia','white',1450,'eng best','An oval-cut lab-grown diamond on a slim polished band. Oval cuts look larger on the hand for their weight and are IGI certified as standard.'],
+ ['cushion-solitaire','Cushion Cut Diamond Ring','rings','sol:cushion','dia','gold',1450,'eng','A cushion-cut lab-grown diamond in a choice of precious metals. Soft corners, brilliant fire, IGI certified.'],
+ ['princess-gold','Princess Gold Diamond Ring','rings','sol:princess','dia','gold',1450,'eng best','A princess-cut lab-grown diamond set in your choice of precious metal. The princess cut maximises brilliance in a square shape. IGI certified.'],
+ ['radiant-gold','Radiant Gold Diamond Ring','rings','sol:radiant','dia','gold',1450,'eng','A radiant-cut lab-grown diamond combining the sparkle of a brilliant with the elegance of a step cut. IGI certified.'],
+ ['elongated-cushion','Elongated Cushion Diamond Ring','rings','sol:ecushion','dia','white',1650,'eng','An elongated cushion-cut lab-grown diamond with soft corners and plenty of brilliance. Configure your metal, carat and size.'],
+ ['emerald-cut','Emerald Cut Diamond Ring','rings','sol:emerald','dia','white',1750,'eng','An emerald-cut lab-grown diamond with long step facets that give a hall-of-mirrors effect. IGI certified as standard.'],
+ ['pink-diamond','Pink Diamond Ring','rings','sol:round','pink','rose',1450,'eng new','A pink lab-grown diamond set in your choice of metal. A rare and romantic alternative to white diamonds.'],
+ ['princess-trilogy','Princess Trilogy Diamond Ring','rings','tri:princess','dia','gold',1550,'eng','Three princess-cut lab-grown diamonds in 18K gold, representing past, present and future. IGI certified.'],
+ ['trilogy-round','Trilogy Round Diamond Ring','rings','tri:round','dia','gold',1550,'eng','Three round brilliant lab-grown diamonds on a classic band. IGI certified. Choose your metal and carat.'],
+ ['oval-melee','Oval Diamond Melee Ring','rings','halo:oval','dia','white',1750,'eng','An oval lab-grown diamond surrounded by a halo of brilliant-cut melee diamonds. IGI certified.'],
+ ['shoulder-diamond-ring','Shoulder Diamond Ring','rings','sol:shoulder','dia','white',1750,'eng new','A round brilliant-cut lab-grown diamond solitaire with pavé-set diamonds cascading down the shoulders. IGI certified.'],
+ ['radiant-baguette','Radiant Baguette Ring','rings','side:radiant','dia','gold',1550,'eng new','A radiant-cut lab-grown diamond flanked by baguette side stones. IGI certified.'],
+ ['gold-melee','Gold Melee Diamond Ring','rings','pave','dia','gold',1750,'','A gold ring set with a pavé of brilliant-cut lab-grown melee diamonds all the way around the band.'],
+ ['baguette-eternity','Baguette Eternity Band','rings','eternity','dia','white',1250,'band','A channel of alternating baguette and round lab-grown diamonds set all the way around the band. IGI certified.'],
+ ['princess-band','Princess Band','rings','pband','dia','white',1550,'band','A channel of princess-cut lab-grown diamonds set across the top of a precious metal band. IGI certified.'],
+ ['diamond-band','Diamond Band','rings','dband','dia','gold',1650,'band','A band set with brilliant-cut lab-grown diamonds across the top. Available in 9K and 18K gold. IGI certified.'],
+ /* Page 2 rings */
+ ['gold-trilogy','Gold Trilogy Ring','rings','tri:gold','dia','gold',1750,'','Three brilliant-cut lab-grown diamonds in yellow gold — symbolising past, present and future. IGI certified.'],
+ ['melee-diamond','Melee Diamond Ring','rings','pave','dia','white',1450,'','Brilliant-cut lab-grown melee diamonds delivering continuous sparkle from every angle. Available in 9K, 18K and platinum. IGI certified.'],
+ ['twist-band','Twist Band','rings','band:twist','dia','white',1250,'band','Brilliant-cut lab-grown diamonds in a flowing twisted band design. IGI certified.'],
+ ['intertwined-eternity','Intertwined Eternity Band','rings','band:int','dia','white',1250,'band','An elegant intertwined eternity band featuring brilliant-cut lab-grown diamonds. IGI certified.'],
+ ['wishbone-band','Wishbone Band','rings','band:wish','dia','white',1250,'band','A wishbone band featuring brilliant-cut lab-grown diamonds in an elegant curved design. IGI certified.'],
+ ['hawaiian-diamond','Hawaiian Diamond Ring','rings','hawaiian:dia','dia','gold',1550,'','A Hawaiian-inspired diamond ring with brilliant-cut lab-grown diamonds in your choice of precious metal. IGI certified.'],
+ ['alexandrite-trilogy','Alexandrite Trilogy Ring','rings','tri:alex','none','white',1650,'new','Lab-grown alexandrite centre stone with brilliant-cut diamond shoulders. Shifts from vivid green to rich red-purple in different light.'],
+ ['gold-cluster','Gold Cluster Diamond Ring','rings','cluster','dia','gold',1750,'','A cluster of lab-grown diamonds set in gold, creating a breathtaking display of brilliance. IGI certified.'],
+ ['hawaiian-ring','Hawaiian Ring','rings','hawaiian','none','gold',1450,'','A beautiful Hawaiian-inspired ring in your choice of precious metal and ring size.'],
+ ['melee-band','Melee Band','rings','band:melee','dia','white',1650,'band','An elegant band set with brilliant-cut lab-grown melee diamonds in your choice of precious metal. IGI certified.'],
+ ['trilogy-ring','Trilogy Diamond Ring','rings','tri:classic','dia','white',1750,'','Three lab-grown diamonds on a classic band symbolising past, present and future. IGI certified.'],
+ ['eternity-diamond','Diamond Eternity Ring','rings','eternity:full','dia','white',1250,'band','A full eternity ring set with brilliant-cut lab-grown diamonds all the way around the band. IGI certified.'],
+ ['emerald-trilogy','Emerald Trilogy Ring','rings','tri:em','dia','white',1400,'','Three brilliant-cut lab-grown diamonds in a classic emerald trilogy setting. IGI certified.'],
+ ['gold-celtic','Gold Celtic Ring with Amethyst','rings','celtic','none','gold',1200,'','A Celtic-inspired ring with an amethyst centre stone set in intricate knotwork. Available in 9K, 18K and platinum.'],
+ ['diamond-studs','Diamond Stud Earrings','earrings','stud','dia','white',400,'best','Classic brilliant-cut lab-grown diamond studs in a choice of carat sizes, metals and clarity grades. IGI certified.'],
+ ['link-drops','Diamond Link Drop Earrings','earrings','link','dia','white',1750,'best','Sculptural paper-link drop earrings in white gold with diamond-pavé connectors. A statement piece.'],
+ ['diamond-hoops','Diamond Hoop Earrings','earrings','hoop','dia','gold',1100,'','Hoops set with brilliant-cut lab-grown diamonds. Choose your metal and carat weight. IGI certified as standard.'],
+ ['moissanite-drops','Gold Diamond Drop Earrings','earrings','drop','dia','white',275,'','Elegant drop earrings in sterling silver with moissanite, or 9K and 18K gold with IGI certified lab-grown diamonds.'],
+ ['double-heart-drops','Double Heart Drop Earrings','earrings','drop','dia','white',1650,'new','Open-frame double heart drop earrings pavé-set with brilliant-cut lab-grown diamonds. A striking statement in white gold or platinum.'],
+ ['three-legs-earrings','Three Legs Earrings','earrings','stud','dia','white',150,'manx','Pavé-set Three Legs of Mann stud earrings — the island\'s emblem in diamonds. Available in sterling silver, 9K and 18K gold.'],
+ ['cuban-diamond-bracelet','Diamond Cuban Link Bracelet','bracelets','cubanD','dia','white',300,'best','Curb links set with brilliant-cut lab-grown diamonds in white gold. A striking everyday piece.'],
+ ['three-legs-bracelet','Three Legs Bracelet','bracelets','legsB','none','gold',150,'manx','The Three Legs of Mann on a fine bracelet in your choice of metal and length. A gift for anyone who calls the island home.'],
+ ['diamond-bangle','Diamond Bangle','bracelets','bangle','dia','gold',260,'','A bangle set with brilliant-cut lab-grown diamonds. Choose your metal.'],
+ ['cuban-bracelet','Cuban Bracelet','bracelets','cuban','none','gold',550,'','A bold Cuban-link bracelet in your choice of metal, width and length.'],
+ ['initial-necklace','Diamond Initial Necklace','necklaces','initial','dia','white',275,'best','Your initial set in brilliant-cut lab-grown diamonds on a fine chain. Available in 9K and 18K gold, platinum and silver.'],
+ ['three-legs-necklace','Three Legs Necklace','necklaces','legs','none','gold',230,'manx','A Three Legs of Mann pendant — the island\'s own emblem — in your choice of metal and chain length.'],
+ ['love-necklace','Love Necklace','necklaces','love','none','rose',195,'','A heart pendant engraved with a letter of your choice. Available in 9K and 18K gold and silver.'],
+ ['pear-necklace','Pear Diamond Necklace','necklaces','pear','dia','white',1400,'new best','A pear-cut lab-grown diamond pendant on a fine chain. Choose your metal, chain length, diamond size and clarity. IGI certified.'],
+ ['diamond-station-necklace','Diamond Station Necklace','necklaces','station','dia','gold',1050,'new','Brilliant-cut lab-grown diamonds in bezel settings spaced along a fine gold chain — the ultimate everyday luxury piece. IGI certified.'],
+ ['rope-necklace','Gold Rope Necklace','necklaces','rope','none','gold',700,'','A classic gold rope chain in your choice of metal, length and width.'],
+ ['cuban-chain','Cuban Chain Necklace','necklaces','cubanN','none','gold',120,'','A bold Cuban-link chain in your choice of metal, length and width.'],
+ ['silver-clover','Silver Clover Necklace','necklaces','clover','dia','white',90,'silver','A four-leaf clover set with moissanite in sterling silver. A beautiful gift under £100.'],
+ ['silver-eternity','Silver Eternity Necklace','necklaces','circle','dia','white',90,'silver','An eternity circle set with moissanite in sterling silver. Under £100.'],
+ ['silver-heart','Silver Heart Necklace','necklaces','heartP','dia','white',90,'silver','A heart pendant set with moissanite in sterling silver. Under £100.'],
+].map((a,i)=>({id:a[0],name:a[1],cat:a[2],k:a[3],st:a[4],m:a[5],price:a[6],tags:a[7].split(' '),d:a[8],i}));
+
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+const COL={gold:['#f6dc8e','#b98a2c','#7a5716'],white:['#f7f7f6','#a8adb3','#6c7177'],rose:['#f7cdb6','#bf7c60','#7f4a36'],silver:['#fbfbfb','#b4b8bd','#747980']};
+const METALS=[['9K Yellow Gold','gold'],['9K White Gold','white'],['9K Rose Gold','rose'],['18K Yellow Gold','gold'],['18K White Gold','white'],['18K Rose Gold','rose'],['Platinum','white']];
+const CLAR=['VS2','VS1','VVS2','VVS1'];
+
+/* Per-product metal uplifts from base price. k9=9K uplift, k18=18K uplift, pt=Platinum uplift (null=not offered).
+   silver:true = Sterling Silver button shown at base price (0 uplift).
+   silver:N    = Sterling Silver button shown with N uplift (e.g. moissanite-drops). */
+const MP={
+ /* Rings — solitaires */
+ 'diamond-solitaire':{k9:-100,k18:200, pt:300},
+ 'oval-solitaire':   {k9:-100,k18:200, pt:300},
+ 'cushion-solitaire':{k9:-100,k18:200, pt:300},
+ 'princess-gold':    {k9:-100,k18:200, pt:300},
+ 'radiant-gold':     {k9:-100,k18:200, pt:300},
+ 'elongated-cushion':{k9:-300,k18:0,   pt:100},
+ 'emerald-cut':      {k9:0,   k18:0,   pt:100},
+ 'pink-diamond':     {k9:-100,k18:200, pt:300},
+ /* Rings — multi-stone */
+ 'princess-trilogy': {k9:-100,k18:200, pt:300},
+ 'trilogy-round':    {k9:-100,k18:200, pt:300},
+ 'oval-melee':       {k9:-300,k18:0,   pt:100},
+ 'shoulder-diamond-ring':{k9:-300,k18:0,pt:100},
+ 'radiant-baguette': {k9:-100,k18:200, pt:300},
+ 'gold-melee':       {k9:-300,k18:0,   pt:100},
+ /* Rings — bands */
+ 'baguette-eternity':{k9:-300,k18:150, pt:150},
+ 'princess-band':    {k9:-200,k18:0,   pt:100},
+ 'diamond-band':     {k9:-200,k18:0,   pt:100},
+ /* Rings — page 2 */
+ 'gold-trilogy':          {k9:-300,k18:0,   pt:100},
+ 'melee-diamond':         {k9:-100,k18:200, pt:300},
+ 'twist-band':            {k9:-450,k18:0,   pt:0},
+ 'intertwined-eternity':  {k9:-450,k18:0,   pt:0},
+ 'wishbone-band':         {k9:-450,k18:0,   pt:0},
+ 'hawaiian-diamond':      {k9:-200,k18:0,   pt:100},
+ 'alexandrite-trilogy':   {k9:-300,k18:0,   pt:100},
+ 'gold-cluster':          {k9:-300,k18:0,   pt:100},
+ 'hawaiian-ring':         {k9:-300,k18:0,   pt:0},
+ 'melee-band':            {k9:-300,k18:0,   pt:100},
+ 'trilogy-ring':          {k9:-300,k18:0,   pt:100},
+ 'eternity-diamond':      {k9:-450,k18:0,   pt:0},
+ 'emerald-trilogy':       {k9:0,   k18:800, pt:800},
+ 'gold-celtic':           {k9:-400,k18:0,   pt:200},
+ /* Earrings */
+ 'diamond-studs':    {k9:-75, k18:0,   pt:0},
+ 'link-drops':       {silver:-1475,k9:-550,k18:0,pt:null},
+ 'diamond-hoops':    {k9:-300,k18:0,   pt:0},
+ 'moissanite-drops': {silver:275,k9:925,k18:1925,pt:null},
+ 'double-heart-drops':{k9:0,   k18:1550,pt:1550},
+ 'three-legs-earrings':{silver:0,k9:750,k18:1650,pt:null},
+ /* Bracelets */
+ 'cuban-diamond-bracelet':{silver:true,k9:3500, k18:6000, pt:null},
+ 'three-legs-bracelet':   {silver:true,k9:550,  k18:1250, pt:null},
+ 'diamond-bangle':        {silver:true,k9:3240, k18:5740, pt:null},
+ 'cuban-bracelet':        {k9:0,       k18:550,           pt:null},
+ /* Necklaces */
+ 'pear-necklace':         {k9:-550,k18:0,    pt:null},
+ 'diamond-station-necklace':{k9:0,k18:850,  pt:950},
+ 'rope-necklace':         {k9:0,   k18:700,  pt:null},
+ 'initial-necklace':      {silver:true,k9:625,  k18:1425, pt:null},
+ 'three-legs-necklace':   {silver:-55, k9:570,  k18:1370, pt:null},
+ 'love-necklace':         {silver:true,k9:605,  k18:1405, pt:null},
+ 'cuban-chain':           {silver:true,k9:1280, k18:2680, pt:null},
+ 'silver-clover':         {silver:true,k9:810,  k18:1660, pt:null},
+ 'silver-eternity':       {silver:true,k9:810,  k18:1660, pt:null},
+ 'silver-heart':          {silver:true,k9:810,  k18:1660, pt:null},
+};
+
+/* Per-product clarity fixed uplifts [VS2, VS1, VVS2, VVS1].
+   Products not listed show no clarity selector. */
+/* Products that show a clarity selector. All use the same percentage formula:
+   VS2=0%, VS1=0.5%, VVS2=1%, VVS1=1.5% of current subtotal (base+metal+carat) */
+const HAS_CLAR=new Set([
+ 'diamond-solitaire','oval-solitaire','cushion-solitaire','princess-gold','radiant-gold',
+ 'elongated-cushion','emerald-cut','princess-trilogy','trilogy-round','oval-melee','shoulder-diamond-ring',
+ 'radiant-baguette','gold-melee',
+ 'gold-trilogy','melee-diamond','gold-cluster','melee-band','trilogy-ring',
+ 'diamond-hoops','diamond-studs','pear-necklace',
+]);
+const CLAR_PCTS={'VS2':0,'VS1':0.005,'VVS2':0.01,'VVS1':0.015};
+const clarUp=(sub,grade)=>Math.round(sub*(CLAR_PCTS[grade]||0));
+
+/* Per-product carat options [label, uplift] — matching what customers see on live site.
+   Only diamond-solitaire uses the premium scale. All other rings use the standard scale. */
+const B=[['1.0ct',0],['1.5ct',400],['2.0ct',800],['3.0ct',1800],['4.0ct',2800],['5.0ct',3800],['6.0ct',4900],['7.0ct',6000]];
+const CA={
+ /* Premium scale — diamond solitaire only */
+ 'diamond-solitaire':B,
+ /* Standard scale — all other rings */
+ 'oval-solitaire':   B,
+ 'cushion-solitaire':B,
+ 'princess-gold':    B,
+ 'radiant-gold':     B,
+ 'elongated-cushion':B,
+ 'emerald-cut':      B,
+ 'princess-trilogy': B,
+ 'trilogy-round':    B,
+ 'oval-melee':       B,
+ 'shoulder-diamond-ring':B,
+ 'radiant-baguette': B,
+ 'gold-melee':       B,
+ /* Page 2 rings */
+ 'gold-trilogy':     B,
+ 'melee-diamond':    B,
+  'gold-cluster':     B,
+ 'melee-band':       B,
+ 'trilogy-ring':     B,
+ 'gold-celtic':      [['1ct',0],['2ct',50],['3ct',100]],
+ /* Earrings */
+ 'diamond-hoops':    [['0.25ct',0],['0.50ct',500],['0.75ct',750],['1.00ct',950],['1.50ct',1150],['2.00ct',1400],['3.00ct',2800]],
+ 'diamond-studs':    [['0.25ct',0],['0.50ct',500],['0.75ct',750],['1.00ct',950],['1.50ct',1150],['2.00ct',1400],['3.00ct',2800]],
+ /* Necklaces */
+ 'pear-necklace':    [['0.5ct',0],['1.0ct',600],['1.5ct',1200],['2.0ct',2100],['3.0ct',3700]],
+};
+
+const SILVER_LABELS={'cuban-diamond-bracelet':'Silver & Moissanite','silver-clover':'Silver & Moissanite','silver-eternity':'Silver & Moissanite','silver-heart':'Silver & Moissanite'};
+const metalKeyOf=m=>!m?null:(m==='Sterling Silver'||Object.values(SILVER_LABELS).includes(m))?'silver':m==='Platinum'?'pt':m.startsWith('9K')?'k9':m.startsWith('18K')?'k18':null;
+const RSIZES='D E F G H I J K L M N O P Q R S T U V W X Y Z'.split(' ');
+const CATN={rings:'Rings',earrings:'Earrings',bracelets:'Bracelets',necklaces:'Necklaces'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gbp=n=>'£'+n.toLocaleString('en-GB');
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('mcd-'+k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem('mcd-'+k,JSON.stringify(v))}catch(e){}};
+let cart=load('cart',[]),wish=load('wish',[]),orders=load('orders',[]),addr=load('addr',null);
+const isSilver=p=>p.m==='silver';
+const cheapestMetal=p=>{
+  const mp=MP[p.id];
+  if(isSilver(p))return{metal:'Sterling Silver',metalPrice:0};
+  if(!mp)return{metal:'',metalPrice:0};
+  const tiers=[];
+  if(mp.silver!=null)tiers.push({mk:'silver',uplift:mp.silver===true?0:mp.silver});
+  ['k9','k18','pt'].forEach(mk=>{if(mp[mk]!=null)tiers.push({mk,uplift:mp[mk]===true?0:(mp[mk]??0)});});
+  if(!tiers.length)return{metal:'',metalPrice:0};
+  tiers.sort((a,b)=>a.uplift-b.uplift);
+  const t=tiers[0];
+  if(t.mk==='silver')return{metal:SILVER_LABELS[p.id]||'Sterling Silver',metalPrice:t.uplift};
+  if(t.mk==='pt')return{metal:'Platinum',metalPrice:t.uplift};
+  const prefix=t.mk==='k9'?'9K':'18K';
+  const col=p.m==='gold'?'Yellow':p.m==='rose'?'Rose':'White';
+  return{metal:`${prefix} ${col} Gold`,metalPrice:t.uplift};
+};
+const minPrice=p=>{const c=cheapestMetal(p);return p.price+(c.metalPrice||0);};
+const hasCarat=p=>!!CA[p.id];
+const hasClar=p=>HAS_CLAR.has(p.id);
+const hasLetter=p=>p.k==='initial'||p.k==='love';
+
+/* Rings that have no size selector on the live site */
+const NO_SIZE=new Set(['emerald-cut','radiant-baguette','diamond-band','princess-band']);
+
+/* Per-product length options for necklaces and bracelets (cm, matching live site) */
+const LO={
+ 'initial-necklace':      ['44cm','47cm','50cm'],
+ 'love-necklace':         ['44cm','47cm','50cm'],
+ 'three-legs-necklace':   ['44cm','47cm','50cm'],
+ 'pear-necklace':         ['44cm','50cm','56cm'],
+ 'rope-necklace':         ['44cm','50cm','56cm'],
+ 'cuban-chain':           ['44cm','50cm','56cm'],
+ 'three-legs-bracelet':   ['18cm','20cm','22cm'],
+ 'diamond-bangle':        ['18cm','20cm','22cm'],
+ 'cuban-bracelet':        ['18cm','20cm','22cm'],
+ 'cuban-diamond-bracelet':['18cm','20cm','23cm'],
+};
+
+const sizeOpts=p=>p.cat==='rings'&&!NO_SIZE.has(p.id)?RSIZES:LO[p.id]||[];
+
+/* ── Art: real photos, with graceful fallback ── */
+function photoImg(id,v,opts){
+ const src=photo(id,v);if(!src)return '';
+ const s=opts||'';
+ return `<img src="${src}" alt="" loading="lazy" ${s}>`;
+}
+
+/* ── Shared UI ── */
+const heartSvg='<svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg>';
+const tagOf=p=>p.tags.includes('new')?'New':p.tags.includes('best')?'Bestseller':p.tags.includes('manx')?'Isle of Man':'';
+const alt=p=>isSilver(p)?'silver':p.m==='gold'?'white':'gold';
+
+function card(p){
+ const ph=photo(p.id,0),ph2=photo(p.id,1);
+ const imgs=ph?`<img class="main" src="${ph}" alt="${esc(p.name)}" loading="lazy">${ph2?`<img class="alt" src="${ph2}" alt="" loading="lazy" aria-hidden="true">`:''}`:
+  `<div style="width:100%;height:100%;background:var(--tile);display:grid;place-items:center;color:var(--mut);font-size:14px">${esc(p.name)}</div>`;
+ return `<div class="card">${tagOf(p)?`<span class="tag">${tagOf(p)}</span>`:''}<button class="heart ${wish.includes(p.id)?'on':''}" data-wish="${p.id}" aria-label="Save ${esc(p.name)}">${heartSvg}</button><a class="ph" href="#p-${p.id}">${imgs}</a><a class="nm" href="#p-${p.id}"><strong>${p.name}</strong></a><div class="sub">From <span class="price">${gbp(minPrice(p))}</span></div></div>`;
+}
+const grid=list=>`<div class="grid">${list.map(card).join('')}</div>`;
+
+const REVS=[
+ ['Alice','Wedding band commission','Andy worked through ideas with me until the band matched the diamonds in my engagement ring exactly.'],
+ ['Anne Marie','Diamond ring','I would recommend Andy completely. My ring arrived at my door and it is beautiful.'],
+ ['Sam','Bespoke ring','I now have the ring I always dreamed of. The quality and the service were excellent from start to finish.'],
+ ['Sean','Bespoke engagement ring','I came in with a rough idea and Andy shaped it into the perfect ring. Completely stress-free, and my fiancée loves it.']
+];
+
+/* ── Home ── */
+const HERO_SLIDES=[
+ {label:'Ring Collection',     sub:'IGI certified lab-grown diamonds',  cta:'Shop rings',     href:'#shop-rings',
+  photos:['diamond-solitaire','oval-solitaire','emerald-cut','pink-diamond','princess-trilogy','trilogy-round','oval-melee','radiant-baguette','gold-melee','cushion-solitaire','princess-gold','radiant-gold']},
+ {label:'Earring Collection',  sub:'Studs, hoops &amp; drops · Fully insured delivery', cta:'Shop earrings',  href:'#shop-earrings',
+  photos:['diamond-studs','diamond-hoops','link-drops','moissanite-drops','diamond-studs','diamond-hoops','link-drops','moissanite-drops']},
+ {label:'Bracelet Collection', sub:'Handcrafted in gold and platinum',   cta:'Shop bracelets', href:'#shop-bracelets',
+  photos:['cuban-diamond-bracelet','three-legs-bracelet','diamond-bangle','cuban-bracelet','cuban-diamond-bracelet','three-legs-bracelet','diamond-bangle','cuban-bracelet']},
+ {label:'Necklace Collection', sub:'Pendants, chains &amp; more',        cta:'Shop necklaces', href:'#shop-necklaces',
+  photos:['silver-clover','silver-heart','silver-eternity','love-necklace','pear-necklace','initial-necklace','rope-necklace','cuban-chain','three-legs-necklace']},
+];
+let _hIdx=0,_hTimer=null;
+function startCarousel(){
+ clearInterval(_hTimer);
+ const dur=5000;
+ let start=Date.now();
+ const bar=$('.hero-progress');
+ function tick(){
+  const elapsed=Date.now()-start;
+  const pct=Math.min(elapsed/dur*100,100);
+  if(bar)bar.style.width=pct+'%';
+  if(elapsed>=dur){nextSlide();start=Date.now();}
  }
+ _hTimer=setInterval(tick,30);
+}
+function goSlide(n){
+ const dots=document.querySelectorAll('.hero-dots button');
+ const reels=document.querySelectorAll('.hero-reel');
+ dots.forEach((d,i)=>{d.classList.remove('on');if(i===n){void d.offsetWidth;d.classList.add('on');}});
+ reels.forEach((r,i)=>r.classList.toggle('on',i===n));
+ _hIdx=n;
+ const s=HERO_SLIDES[n];
+ const lbl=$('#hLabel'),sub=$('#hSub'),cta=$('#hCta');
+ if(lbl)lbl.textContent=s.label;
+ if(sub)sub.innerHTML=s.sub;
+ if(cta){cta.textContent=s.cta;cta.href=s.href;}
+}
+function nextSlide(){goSlide((_hIdx+1)%HERO_SLIDES.length);}
+function makeReel(s,i){
+ const imgs=s.photos.map(id=>{const src=photo(id,0);return src?`<img src="${src}" alt="">`:''}).join('');
+ return `<div class="hero-reel ${i===0?'on':''}"><div class="hero-strip">${imgs}${imgs}</div></div>`;
+}
+function home(){
+ const reels=HERO_SLIDES.map((s,i)=>makeReel(s,i)).join('');
+ const dots=HERO_SLIDES.map((_,i)=>`<button class="${i===0?'on':''}" data-dot="${i}" aria-label="Slide ${i+1}"></button>`).join('');
+ setTimeout(()=>{startCarousel();},50);
+ const cats=[['rings','diamond-solitaire','Rings','Engagement &amp; bands'],['earrings','diamond-studs','Earrings','Studs &amp; drops'],['bracelets','cuban-diamond-bracelet','Bracelets','Diamond &amp; gold'],['necklaces','pear-necklace','Necklaces','Pendants &amp; chains']].map(([cat,id,label,sub])=>{const src=photo(id,0);return `<a class="cat" href="#shop-${cat}"><div class="t">${src?`<img src="${src}" alt="${label}">`:`<div style="background:var(--tile);width:100%;height:100%"></div>`}</div><span>${label}</span><small>${sub}</small></a>`}).join('');
+ return `<section class="hero"><div class="hero-left"><div class="hero-eyebrow">Manx Crown Diamonds</div><h1 id="hLabel">${HERO_SLIDES[0].label}</h1><div class="sub" id="hSub">${HERO_SLIDES[0].sub}</div><a class="btn" id="hCta" href="${HERO_SLIDES[0].href}">${HERO_SLIDES[0].cta}</a><div class="hero-dots">${dots}</div><div class="hero-creds"><span>IGI &amp; GIA certified</span><span style="opacity:.3">|</span><span>Isle of Man</span><span style="opacity:.3">|</span><span>Insured delivery</span></div></div><div class="hero-right">${reels}</div></section>
+ <section class="band"><div class="wrap">
+  <div class="head"><h2>Shop By Category</h2></div>
+  <div class="cats">${cats}</div>
+ </div></section>
+ <section class="band" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Featured Pieces</h2><a href="#shop-all">View the full collection</a></div>
+  ${grid(P.filter(p=>p.tags.includes('best')).slice(0,9))}
+ </div></section>
+ <section class="split">
+  <div style="position:relative;height:620px;overflow:hidden">
+   <div class="bespoke-grid">
+    <div class="bg-main"><img src="images/bespoke.jpg" alt="Bespoke jewellery"></div>
+    <div><img src="images/three-legs2.jpg" alt="Three legs pendant"></div>
+    <div><img src="images/diamond-studs.jpg" alt="Diamond stud earrings"></div>
+   </div>
+  </div>
+  <div class="tx">
+   <h2>Bespoke Jewellery Design</h2>
+   <p class="mut">Bring a sketch, a photo or just a feeling. We turn it into a design, refine it with you until it's right, then hand-make it with IGI or GIA certified stones. One of a kind, and made to be handed down.</p>
+   <div class="acts"><a class="btn" href="#bespoke">Start a commission</a><a class="btn ghost" href="#contact">Book a consultation</a></div>
+  </div>
+ </section>
+ <section class="band"><div class="wrap">
+  <div class="head"><h2>The Isle Of Man Collection</h2><a href="#shop-manx">Shop the collection</a></div>
+  <div class="twocol" style="align-items:center">
+   <div>${grid(P.filter(p=>p.tags.includes('manx')))}</div>
+   <div><p class="mut" style="font-size:17px">The Three Legs of Mann, worn close. Pendants and bracelets carrying the island's emblem, made here and finished by hand. A gift for anyone who calls the island home, wherever they are now.</p></div>
+  </div>
+ </div></section>
+ <section class="band" style="background:var(--tile)"><div class="wrap">
+  <div class="head"><h2>What Our Clients Say</h2><span style="color:var(--gold)">★★★★★ 5.0 from every review</span></div>
+  <div class="revs">${REVS.map(([n,w,t])=>`<div class="rev"><div class="st">★ ★ ★ ★ ★</div><p>${t}</p><div class="rev-attr">${n} &mdash; ${w}</div></div>`).join('')}</div>
+ </div></section>
+ <section class="band"><div class="wrap vals">
+  <div><svg viewBox="0 0 48 48"><path d="M10 18 18 8h12l8 10-14 22z"/><path d="M10 18h28M18 8l6 10 6-10M24 18v22"/></svg><h3>Certified Diamonds</h3><p class="mut">Every diamond is IGI or GIA certified. Stones of 0.5ct and over come with their own certificate.</p></div>
+  <div><svg viewBox="0 0 48 48"><path d="M8 40V18l16-10 16 10v22z"/><path d="M18 40V28h12v12"/></svg><h3>Made To Order</h3><p class="mut">Every piece is made to order, usually within three to five weeks, and delivered fully insured.</p></div>
+  <div><svg viewBox="0 0 48 48"><path d="M24 6 38 12v11c0 9-6 15-14 19-8-4-14-10-14-19V12z"/><path d="m17 24 5 5 9-10"/></svg><h3>Insured To Your Door</h3><p class="mut">Fully insured, tracked delivery and secure payment. As every piece is made to order, we do not accept returns unless an item is faulty.</p></div>
+ </div></section>`;
+}
 
- function moveCarousel(dir) {
- goTo(current + dir);
- resetAuto();
+/* ── Shop ── */
+const SHOPS={
+ all:        ['The collection',()=>P],
+ engagement: ['Engagement rings',()=>P.filter(p=>p.tags.includes('eng'))],
+ rings:      ['Rings',()=>P.filter(p=>p.cat==='rings')],
+ earrings:   ['Earrings',()=>P.filter(p=>p.cat==='earrings')],
+ bracelets:  ['Bracelets',()=>P.filter(p=>p.cat==='bracelets')],
+ necklaces:  ['Necklaces',()=>P.filter(p=>p.cat==='necklaces')],
+ manx:       ['Isle of Man collection',()=>P.filter(p=>p.tags.includes('manx'))],
+ silver:     ['Silver &amp; moissanite',()=>P.filter(p=>p.tags.includes('silver'))]
+};
+const SHAPES=[['','All shapes'],['round','Round'],['oval','Oval'],['princess','Princess'],['cushion','Cushion'],['emerald','Emerald'],['radiant','Radiant']];
+let F={sh:'',pr:'',sort:'feat',pg:1};
+
+function shop(key){
+ const[t,fn]=SHOPS[key]||SHOPS.all;const ringy=['rings','engagement'].includes(key);
+ let list=fn().filter(p=>(!F.sh||!ringy||(p.k.split(':')[1]||'').includes(F.sh))&&(!F.pr||(F.pr==='a'?p.price<300:F.pr==='b'?p.price>=300&&p.price<1000:p.price>=1000)));
+ if(F.sort==='lo')list=[...list].sort((a,b)=>a.price-b.price);
+ if(F.sort==='hi')list=[...list].sort((a,b)=>b.price-a.price);
+ const PER=20;const total=list.length;const totalPages=Math.max(1,Math.ceil(total/PER));
+ const pg=Math.min(Math.max(F.pg,1),totalPages);
+ const paged=list.slice((pg-1)*PER,pg*PER);
+ const from=(pg-1)*PER+1,to=Math.min(pg*PER,total);
+ const pager=totalPages>1?`<div class="pager"><button class="btn ghost" data-spg="${pg-1}" ${pg<=1?'disabled':''}>← Prev</button><span class="mut" style="font-size:14px">Page ${pg} of ${totalPages}</span><button class="btn ghost" data-spg="${pg+1}" ${pg>=totalPages?'disabled':''}>Next →</button></div>`:'';
+ return `<div class="wrap"><div class="shopTop"><div><div class="crumb"><a href="#home">Home</a> / ${t}</div><h1 style="margin-top:8px">${t}</h1></div>
+  <div class="chips">${['all','rings','earrings','bracelets','necklaces'].map(k=>`<a class="chip ${k===key?'on':''}" href="#shop-${k}">${k==='all'?'All':SHOPS[k][0]}</a>`).join('')}</div></div>
+  <div class="bar"><div class="chips">${ringy?`<select id="fSh" aria-label="Diamond shape">${SHAPES.map(([v,n])=>`<option value="${v}" ${F.sh===v?'selected':''}>${n}</option>`).join('')}</select>`:''}<select id="fPr" aria-label="Price"><option value="">Any price</option><option value="a" ${F.pr==='a'?'selected':''}>Under £300</option><option value="b" ${F.pr==='b'?'selected':''}>£300 to £1,000</option><option value="c" ${F.pr==='c'?'selected':''}>£1,000 and over</option></select>${F.sh||F.pr?'<button class="lnk" id="fClear">Clear filters</button>':''}</div>
+  <div class="chips" style="align-items:center"><span class="mut" style="font-size:14px">${total>PER?`${from}–${to} of ${total}`:`${total}`} piece${total===1?'':'s'}</span><select id="fSort" aria-label="Sort"><option value="feat">Featured</option><option value="lo" ${F.sort==='lo'?'selected':''}>Price, low to high</option><option value="hi" ${F.sort==='hi'?'selected':''}>Price, high to low</option></select></div></div>
+  ${paged.length?grid(paged):'<div class="empty"><h3>Nothing Matches Those Filters</h3><button class="btn ghost" id="fClear">Clear filters</button></div>'}
+  ${pager}
+  <div class="band" style="text-align:center"><p class="mut">Can't see what you're looking for?</p><a class="btn ghost" href="#bespoke">Design it with us</a></div></div>`;
+}
+
+/* ── PDP ── */
+let PS={};
+const priceOf=s=>{
+ const p=byId[s.id];
+ const metalUp=s.metalPrice||0;
+ const caratUp=s.carat?(CA[p.id]?.find(c=>c[0]===s.carat)?.[1]??0):0;
+ const sub=p.price+metalUp+caratUp;
+ return sub+(s.clar?clarUp(sub,s.clar):0);
+};
+
+function pdp(id){
+ const p=byId[id];if(!p)return notFound();
+ if(PS.id!==id){
+  const mp=MP[p.id];
+  const defCM=cheapestMetal(p);
+  const defC=CA[p.id]?CA[p.id][0][0]:'';
+  PS={id,metal:defCM.metal,metalPrice:defCM.metalPrice,carat:defC,clar:hasClar(p)?'VS2':'',size:'',letter:hasLetter(p)?'A':'',qty:1,view:0,err:''};
  }
+ const mcol=isSilver(p)||PS.metal==='Sterling Silver'?'silver':(METALS.find(m=>m[0]===PS.metal)||METALS[3])[1];
+ const sz=sizeOpts(p),rel=P.filter(x=>x.cat===p.cat&&x.id!==id).slice(0,4);
+ const due=new Date();due.setDate(due.getDate()+28);
+ const ob=(key,list,lbl)=>`<div class="opts">${list.map(([v,extra])=>`<button class="${PS[key]===v?'on':''}" data-o="${key}:${esc(v)}">${v}${extra?`<small>+${gbp(extra)}</small>`:''}</button>`).join('')}</div>`;
+ const thumbs=[0,1,2].map(v=>{const src=photo(id,v);return src?`<button class="${PS.view===v?'on':''}" data-view="${v}" aria-label="View ${v+1}"><img src="${src}" alt="" loading="lazy"></button>`:''}).filter(Boolean).join('');
+ const mainImg=photo(id,PS.view);
+ return `<div class="wrap"><div class="crumb"><a href="#home">Home</a> / <a href="#shop-${p.cat}">${CATN[p.cat]}</a> / ${p.name}</div>
+  <div class="pdp">
+   <div class="gal"><div class="thumbs">${thumbs}</div><div class="main">${mainImg?`<img src="${mainImg}" alt="${esc(p.name)}">`:''}</div></div>
+   <div>
+    <h1 style="font-size:clamp(32px,4vw,44px)">${p.name}</h1>
+    <div class="price" style="font-size:28px;font-family:'Cormorant Garamond',serif;color:var(--gold);margin:8px 0 16px">${gbp(priceOf(PS))}</div>
+    <p class="mut" style="font-size:15px;line-height:1.7;margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid var(--line)">${p.d}</p>
+    ${hasCarat(p)?`<div class="opt"><div class="l"><span>Diamond size (lab-grown)${(id==='diamond-hoops'||id==='diamond-studs')?' <small class="mut" style="font-size:11px;font-weight:400">— carat weight per earring</small>':''}</span><span class="mut">${PS.carat}</span></div>${ob('carat',CA[id])}</div>`:''}
+    ${hasClar(p)?`<div class="opt"><div class="l"><span>Clarity</span><span class="mut">${PS.clar}</span></div>${(()=>{const metalUp=PS.metalPrice||0;const caratUp=PS.carat?(CA[id]?.find(c=>c[0]===PS.carat)?.[1]??0):0;const sub=p.price+metalUp+caratUp;return ob('clar',CLAR.map(g=>[g,clarUp(sub,g)]));})()}</div>`:''}
+    ${(()=>{const mp=MP[id];if(isSilver(p))return`<div class="opt"><div class="l"><span>Metal</span><span class="mut">${PS.metal}</span></div><div class="opts"><button class="on">Sterling Silver</button></div></div>`;if(!mp)return'';let btns='';if(mp.silver!=null){const slbl=SILVER_LABELS[id]||'Sterling Silver';btns+=`<button class="${PS.metal===slbl?'on':''}" data-o="metal:${slbl}"><i style="background:linear-gradient(135deg,${COL.silver[0]},${COL.silver[1]})"></i>${slbl}</button>`;};METALS.forEach(([n,c])=>{const mk=metalKeyOf(n);if(mk&&mp[mk]!=null)btns+=`<button class="${PS.metal===n?'on':''}" data-o="metal:${n}"><i style="background:linear-gradient(135deg,${COL[c][0]},${COL[c][1]})"></i>${n}</button>`;});return`<div class="opt"><div class="l"><span>Metal</span><span class="mut">${PS.metal}</span></div><div class="opts metals">${btns}</div></div>`;})()}
+    ${hasLetter(p)?`<div class="opt"><div class="l"><span>Letter</span><span class="mut">${PS.letter}</span></div><div class="sizes">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c=>`<button class="${PS.letter===c?'on':''}" data-o="letter:${c}">${c}</button>`).join('')}</div></div>`:''}
+    ${sz.length?`<div class="opt"><div class="l"><span>${p.cat==='rings'?'Ring size (UK)':'Length'}</span>${p.cat==='rings'?'<button class="lnk" data-sizeguide>Size guide</button>':''}</div><div class="sizes">${sz.map(s=>`<button class="${PS.size===s?'on':''}" data-o="size:${esc(s)}">${s}</button>`).join('')}</div>${PS.err?`<div class="err">${PS.err}</div>`:''}</div>`:''}
+    <div class="opt" style="display:flex;gap:12px;flex-wrap:wrap"><div class="qty"><button data-q="-1">−</button><span>${PS.qty}</span><button data-q="1">+</button></div><button class="btn" style="flex:1" id="add">Add to basket</button><button class="tb heart ${wish.includes(id)?'on':''}" style="position:static;border:1px solid var(--line);width:48px;height:48px" data-wish="${id}">${heartSvg}</button></div>
+    <div class="spec"><div><b style="font-weight:500">Your piece:</b> ${[PS.carat,PS.clar&&PS.clar+' clarity',PS.metal,PS.letter&&'letter '+PS.letter,PS.size&&(p.cat==='rings'?'size '+PS.size:PS.size)].filter(Boolean).join(', ')}</div><div class="mut">Made to order. Estimated delivery by ${due.toLocaleDateString('en-GB',{day:'numeric',month:'long'})}.</div></div>
+    <div class="perks"><div>✓ Fully insured delivery</div><div>✓ IGI certified lab-grown diamonds; individual certificate from 0.5ct</div><div>✓ Made to order — no returns unless faulty</div></div>
+    <div style="margin-top:24px"><details open><summary>Details</summary><ul><li>${p.d}</li><li>Made to order in 3 to 5 weeks</li><li>Resizing available on request</li></ul></details><details><summary>Delivery and returns</summary><p>Delivery is fully insured and tracked. As every piece is made to order, we do not accept returns unless an item is faulty.</p></details><details><summary>Questions about this piece?</summary><p>Call +44 7624 368505 or email andy@manxcrowndiamonds.com and Andy will help you choose.</p></details></div>
+   </div>
+  </div>
+  <section class="band" style="padding-top:0"><div class="head"><h2>You May Also Like</h2></div>${grid(rel)}</section></div>`;
+}
 
- function resetAuto() {
- clearInterval(autoTimer);
- autoTimer = setInterval(() => goTo(current + 1), 5000);
+/* ── Basket line ── */
+const lineHtml=(l,i,edit=true)=>{const p=byId[l.id];const src=photo(p.id,0);return `<div class="line"><a class="t" href="#p-${p.id}">${src?`<img src="${src}" alt="${esc(p.name)}">`:`<div style="width:100%;height:100%;background:var(--tile)"></div>`}</a><div><div>${p.name}</div><div class="meta">${[l.carat,l.clar,l.metal,l.letter&&'Letter '+l.letter,l.size&&(p.cat==='rings'?'Size '+l.size:l.size)].filter(Boolean).map(esc).join(', ')}</div>${edit?`<div style="display:flex;gap:12px;align-items:center;margin-top:8px"><div class="qty"><button data-lq="${i}:-1">−</button><span>${l.qty}</span><button data-lq="${i}:1">+</button></div><button class="lnk" data-rm="${i}">Remove</button></div>`:`<div class="meta">Qty ${l.qty}</div>`}</div><div class="price">${gbp(priceOf(l)*l.qty)}</div></div>`};
+
+const sub=()=>cart.reduce((a,l)=>a+priceOf(l)*l.qty,0);
+const count=()=>cart.reduce((a,l)=>a+l.qty,0);
+const totals=()=>`<div class="row"><span>Subtotal</span><span class="price">${gbp(sub())}</span></div><div class="row"><span>Insured delivery</span><span>Free</span></div><div class="row tot"><span>Total</span><span class="price">${gbp(sub())}</span></div>`;
+
+/* ── Other pages ── */
+const bespoke=()=>`<section class="split"><div class="art"><img src="images/bespoke.jpg" alt="Bespoke jewellery"></div><div class="tx"><h1>Bespoke Jewellery Design</h1><p class="mut">Bring a sketch, a photo or just a feeling. We turn it into a design, refine it with you until it's right, then hand-make it with IGI or GIA certified stones. One of a kind, and made to be handed down.</p><a class="btn" href="#brief">Start your brief</a></div></section>
+<section class="band"><div class="wrap"><h2>How it works</h2><div class="proc" style="margin-top:20px"><div><img class="pimg" src="images/three-legs.jpg" alt="Gold three legs of Mann"><h3>1. Consultation</h3><p class="mut">Share your idea, however rough. We turn it into a design brief with stone, metal and budget.</p></div><div><img class="pimg" src="images/earrings-link.jpg" alt="Diamond link drop earrings"><h3>2. Design and approval</h3><p class="mut">You see the design and we refine it together until it's exactly what you pictured.</p></div><div><img class="pimg" src="images/alexandrite-trilogy.jpg" alt="Alexandrite trilogy ring"><h3>3. Handcrafted for you</h3><p class="mut">Your piece is crafted to order with IGI or GIA certified stones, then delivered fully insured.</p></div></div></div></section>
+<section class="band" id="brief" style="background:var(--tile)"><div class="wrap twocol"><div><h2>Tell us about your piece</h2><p class="mut">We reply personally, usually within a day. Share as much or as little as you have — a rough idea is enough to get started.</p><p style="margin-top:16px">+44 7624 368505<br>andy@manxcrowndiamonds.com</p></div><form id="bf" class="fg" enctype="multipart/form-data"><label>Name<input class="inp" id="b-n" name="name" required></label><label>Email<input class="inp" id="b-e" name="email" type="email" required></label><label>Phone<input class="inp" id="b-p" name="phone" type="tel"></label><label>Piece<select class="inp" id="b-t" name="piece"><option>Engagement ring</option><option>Wedding band</option><option>Earrings</option><option>Necklace or pendant</option><option>Bracelet</option><option>Remodel an heirloom</option><option>Something else</option></select></label><label>Budget<select class="inp" id="b-b" name="budget"><option>Under £1,000</option><option>£1,000 to £2,500</option><option>£2,500 to £5,000</option><option>£5,000 to £10,000</option><option>£10,000 and over</option></select></label><label class="f2">Your idea<textarea class="inp" id="b-m" name="enquiry" required placeholder="Stone shape, metal, style, a ring it needs to sit beside…" style="height:120px"></textarea></label><label class="f2">Inspiration links (optional)<input class="inp" id="b-l" name="inspiration_links" type="text" placeholder="Pinterest board, Instagram post, any URL…"></label><label class="f2" style="cursor:pointer">Photos (optional)<div id="bUploadArea" style="border:2px dashed var(--line);padding:24px;text-align:center;margin-top:6px;transition:border-color .2s;border-radius:2px"><p class="mut" style="font-size:14px;margin:0">Drag photos here or click to browse</p><p class="mut" style="font-size:12px;margin:4px 0 0">JPG, PNG or PDF — up to 5 files</p><input type="file" id="b-f" name="photos" accept="image/*,.pdf" multiple style="position:absolute;left:-9999px;opacity:0;width:1px;height:1px"></div><div id="bFileList" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"></div></label><div class="f2"><button class="btn wide" id="bBtn" type="button" onclick="bfSubmit()">Send my brief</button><p id="bMsg" class="mut" style="margin-top:8px"></p></div></form></div></section>
+`;
+
+const watches=()=>`<section class="split"><div class="art"><img src="images/watch-rolex-gmtmaster.jpg" alt="Rolex GMT-Master II" onerror="this.parentElement.style.background='var(--tile)'"></div><div class="tx"><h1>Watch Concierge</h1><p class="mut">Looking for a specific watch? We source luxury and sports watches to order — new, pre-owned, or hard to find. Tell us what you're after and we'll find it.</p><p class="mut">Rolex, Patek Philippe, Audemars Piguet, Tag Heuer, Tudor, Breitling, Omega and more. If it exists, we can find it.</p><div class="acts"><a class="btn" onclick="document.getElementById('wForm').scrollIntoView({behavior:'smooth'});return false" href="#">Enquire now</a></div></div></section>
+<section class="band" style="background:var(--bg)"><div class="wrap"><div style="max-width:520px;margin-bottom:48px"><p style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px">Watch concierge</p><h2 style="margin-bottom:16px">The kinds of watches we source</h2><p class="mut">From Rolex to Patek Philippe. New, pre-owned, or hard to find — if it exists, we can get it.</p></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:32px">${[['watch-rolex-skydweller-gold','Rolex Sky-Dweller','Two-tone gold & steel'],['watch-rolex-skydweller-rosegold','Rolex Sky-Dweller','Everose gold'],['watch-rolex-gmtmaster','Rolex GMT-Master II','Steel, Batman bezel'],['watch-omega-speedmaster','Omega Speedmaster','Moonwatch Professional'],['watch-tag-formula1','TAG Heuer Formula 1','Steel, blue dial'],['watch-ap-royaloak','Audemars Piguet Royal Oak','Steel, diamond bezel'],['watch-patek-aquanaut','Patek Philippe Aquanaut','Steel, chocolate dial'],['watch-rolex-yachtmaster','Rolex Yacht-Master','Steel & platinum, blue dial']].map(([img,name,sub])=>`<div><div style="aspect-ratio:1;overflow:hidden"><img src="images/${img}.jpg" alt="${name}" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></div><div style="padding:14px 0 4px"><strong style="font-family:'Cormorant Garamond',serif;font-size:19px;display:block">${name}</strong><span style="color:var(--mut);font-size:13px">${sub}</span></div></div>`).join('')}</div></div></section>
+<section class="band" style="background:var(--tile)"><div class="wrap"><h2 style="text-align:center;margin-bottom:56px">How it works</h2><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:48px">${[['Tell us what you want','Share the reference, brand, or describe the style you have in mind. Budget and condition preference too.'],['We source it','We search our network of authorised dealers and trusted pre-owned sources to find your watch.'],['Delivered to your door','Once found, your watch is verified, insured and delivered directly to you.']].map(([h,p],i)=>`<div style="padding:0"><div style="font-family:'Cormorant Garamond',serif;font-size:72px;color:var(--gold);line-height:1;margin-bottom:24px;opacity:.5">${i+1}</div><h3 style="font-size:20px;margin-bottom:14px">${h}</h3><p class="mut" style="font-size:15px;line-height:1.75">${p}</p></div>`).join('')}</div><div style="text-align:center;margin-top:56px"><a class="btn" onclick="document.getElementById('wForm').scrollIntoView({behavior:'smooth'});return false" href="#">Enquire now</a></div></div></section>
+<section class="band" id="wForm" style="background:var(--bg)"><div class="wrap twocol"><div><h2>Tell us what you're looking for</h2><p class="mut">We reply personally, usually within a day. Share the reference, condition, and your budget — or just describe what you have in mind.</p></div><form id="wf" class="fg" action="https://formsubmit.co/ajax/andy@manxcrowndiamonds.com" method="POST"><input type="hidden" name="_subject" value="Watch enquiry"><input type="hidden" name="_template" value="table"><label>Name<input class="inp" name="name" required></label><label>Email<input class="inp" name="email" type="email" required></label><label>Phone<input class="inp" name="phone" type="tel"></label><label>Condition preference<select class="inp" name="condition"><option value="">No preference</option><option>New / unworn</option><option>Pre-owned</option></select></label><label class="f2">What are you looking for?<textarea class="inp" name="watch" required placeholder="e.g. Rolex GMT-Master II Batman, steel, full set, budget £12,000" style="height:120px"></textarea></label><div class="f2"><button class="btn wide" id="wBtn" type="submit">Send enquiry</button><p id="wMsg" class="mut" style="margin-top:8px"></p></div></form></div></section>`;
+
+const about=()=>`<section class="split"><div class="art"><img src="images/about.jpg" alt="About Manx Crown Diamonds"></div><div class="tx"><h1>Our Story</h1><p class="mut">Manx Crown Diamonds is a luxury jewellery house on the Isle of Man. We offer a collection of rings, earrings, bracelets and necklaces you can configure yourself, alongside fully bespoke commissions.</p><p class="mut">Every piece is made to order with care and personal service, using only IGI and GIA certified diamonds and precious metals, and is made to last a lifetime and beyond.</p><a class="btn" href="#bespoke">Start a bespoke piece</a></div></section>`;
+
+function sizeTable(){const r=[['F','42.7','13.6','3'],['H','45.2','14.4','4'],['J','47.8','15.2','5'],['L','50.3','16.0','5.5'],['N','52.8','16.8','6.5'],['P','55.3','17.6','7.5'],['R','57.8','18.4','8.5'],['T','60.3','19.2','9.5'],['V','62.8','20.0','10.5'],['X','65.3','20.8','11.5'],['Z','67.8','21.6','12.5']];return `<h2>Ring Sizes</h2><p class="mut">Wrap a strip of paper round the base of your finger, mark where it meets and measure in millimetres.</p><div class="scroll"><table><thead><tr><th>UK</th><th class="n">Circumference mm</th><th class="n">Diameter mm</th><th class="n">US</th></tr></thead><tbody>${r.map(x=>`<tr><td>${x[0]}</td><td class="n">${x[1]}</td><td class="n">${x[2]}</td><td class="n">${x[3]}</td></tr>`).join('')}</tbody></table></div>`}
+
+const help=()=>`<div class="wrap band"><h1>Delivery, returns and sizing</h1><div class="twocol" style="margin-top:20px"><div>${[['How long will my piece take?','Every piece is made to order, usually in 3 to 5 weeks.'],['How much is delivery?','Delivery is free and fully insured.'],['Can I return my piece?','As every piece is made to order, we do not accept returns unless an item is faulty. Please contact us at andy@manxcrowndiamonds.com if you have an issue.'],['Are your diamonds certified?','We use only IGI and GIA certified diamonds. Lab-grown diamonds of 0.5ct and above come with an individual IGI certificate.'],['Can my ring be resized?','Yes. Resizing is available on request; just email us.']].map(([q,a],i)=>`<details ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div><div>${sizeTable()}</div></div></div>`;
+
+const contact=()=>`<div class="wrap band twocol"><div><h1>Contact</h1><p class="mut">For questions about a piece, a bespoke commission or an appointment, get in touch with Andy directly.</p><p>Phone: +44 7624 368505<br>Email: andy@manxcrowndiamonds.com<br>Isle of Man</p></div><form id="cf" class="fg"><label>Name<input class="inp" required id="c-n"></label><label>Email<input class="inp" type="email" required id="c-e"></label><label class="f2">Message<textarea class="inp" required id="c-m"></textarea></label><div class="f2"><button class="btn wide">Send message</button><p id="cMsg" class="mut"></p></div></form></div>`;
+
+const wishlist=()=>{const l=wish.map(i=>byId[i]).filter(Boolean);return `<div class="wrap band"><h1>Wishlist</h1>${l.length?grid(l):'<div class="empty"><p class="mut">Tap the heart on any piece to save it here.</p><a class="btn" href="#shop-all">Browse the collection</a></div>'}</div>`};
+
+const basket=()=>`<div class="wrap band" style="max-width:960px"><h1>Your Basket</h1>${cart.length?`<div class="bsk-grid"><div>${cart.map((l,i)=>lineHtml(l,i,true)).join('')}</div><div style="background:var(--tile);padding:28px"><h3 style="margin-bottom:20px">Order Summary</h3>${totals()}<div style="margin-top:24px"><a class="btn wide" href="#checkout">Proceed to checkout</a></div><div style="margin-top:12px;text-align:center;font-size:12px;color:var(--mut)">Fully insured delivery · Made to order in 3–5 weeks</div></div></div>`:`<div class="empty"><p class="mut">Your basket is empty.</p><a class="btn" href="#shop-all">Browse the collection</a></div>`}</div>`;
+
+const checkout=()=>{if(!cart.length)return `<div class="wrap empty"><p class="mut">Your basket is empty.</p><a class="btn" href="#shop-all">Browse the collection</a></div>`;
+return `<div class="wrap band" style="max-width:1060px"><h1>Checkout</h1>
+<div class="chk-grid">
+<div>
+ <h3 style="margin-bottom:20px;font-family:'Cormorant Garamond',serif;font-size:22px">Your details</h3>
+ <div class="fg co-form">
+  <label>First name<input class="inp" id="co-fn" required placeholder="Jane"></label>
+  <label>Last name<input class="inp" id="co-ln" required placeholder="Smith"></label>
+  <label style="grid-column:1/-1">Email<input class="inp" id="co-em" type="email" required placeholder="jane@example.com"></label>
+  <label style="grid-column:1/-1">Phone<input class="inp" id="co-ph" type="tel" placeholder="+44 7700 900000"></label>
+  <label style="grid-column:1/-1">Address<input class="inp" id="co-ad" required placeholder="1 Main Street"></label>
+  <label>City<input class="inp" id="co-ci" required placeholder="Douglas"></label>
+  <label>Postcode<input class="inp" id="co-pc" required placeholder="IM1 1AA"></label>
+  <label style="grid-column:1/-1">Country<select class="inp" id="co-co" required><option value="">Select…</option><option>Isle of Man</option><option>United Kingdom</option><option>Ireland</option><option>United States</option><option>Canada</option><option>Australia</option><option>New Zealand</option><option>France</option><option>Germany</option><option>Spain</option><option>Italy</option><option>Switzerland</option><option>Other</option></select></label>
+  <label style="grid-column:1/-1">Order notes (optional)<textarea class="inp" id="co-no" placeholder="Special requests or messages…" style="height:80px"></textarea></label>
+ </div>
+ <div style="margin-top:36px">
+  <h3 style="margin-bottom:16px;font-family:'Cormorant Garamond',serif;font-size:22px">Secure payment</h3>
+  <p class="mut" style="font-size:13px;margin-bottom:20px">Fill in your details above then click Pay Now. Your card details are entered securely via SumUp — we never see your card number.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:24px">
+   ${[['🔒','256-bit SSL','Secure checkout'],['💎','IGI Certified','Authenticated diamonds'],['📦','Fully insured','Tracked delivery']].map(([ic,t,s])=>`<div style="border:1px solid rgba(201,169,97,0.25);padding:14px 10px;text-align:center;background:var(--tile)"><div style="font-size:20px;margin-bottom:6px">${ic}</div><div style="font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:600;color:var(--vel)">${t}</div><div style="font-size:10px;color:var(--mut);margin-top:2px">${s}</div></div>`).join('')}
+  </div>
+  <p style="font-size:12px;color:var(--mut);margin-bottom:16px">Secured by SumUp · Visa · Mastercard · Amex · 256-bit SSL</p>
+  <button class="btn wide" id="coBtn" onclick="coPlace()">Pay Now →</button>
+  <p id="coErr" style="display:none;color:#c0392b;font-size:13px;margin-top:12px"></p>
+  <div id="sumup-card" style="display:none;margin-top:24px"></div>
+ </div>
+</div>
+<div class="ord-sum" style="background:var(--tile);padding:28px">
+ <h3 style="margin-bottom:20px">Order Summary</h3>
+ ${cart.map(l=>lineHtml(l,0,false)).join('')}
+ <div style="margin-top:16px;border-top:1px solid var(--line);padding-top:16px">${totals()}</div>
+ <div style="margin-top:16px;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:var(--mut);line-height:1.6">
+  <strong style="display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px;color:var(--ink)">3–5 week delivery</strong>
+  Every piece is made to order. We always aim to be as quick as we can.
+ </div>
+ <div style="margin-top:12px"><a class="lnk" href="#basket">← Edit basket</a></div>
+</div>
+</div>
+`};
+
+const notFound=()=>`<div class="wrap empty"><h1>Page Not Found</h1><a class="btn" href="#home">Back to home</a></div>`;
+const _legalPage=(title,body)=>`<div class="wrap" style="max-width:860px;padding:48px 20px 80px"><h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(32px,5vw,52px);color:var(--gold);margin-bottom:8px">${title}</h1><p style="color:var(--mut);font-size:14px;margin-bottom:40px">Last updated: March 2025</p><div style="line-height:1.8;font-size:15px">${body}</div><div style="margin-top:48px"><a class="btn ghost" href="#home">← Back to home</a></div></div>`;
+const terms=()=>_legalPage('Terms &amp; Conditions',`
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">1. Company Information</h2>
+<p><strong>Manx Crown Diamonds</strong> · IOM Company No. 137799C · Isle of Man<br>Email: <a href="mailto:andy@manxcrowndiamonds.com" style="color:var(--gold)">andy@manxcrowndiamonds.com</a> · Phone: +44 7624 368505</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">2. Orders &amp; Pricing</h2>
+<p>All orders are subject to acceptance by Manx Crown Diamonds. We reserve the right to refuse any order at our discretion. All prices are quoted in British Pounds Sterling (GBP) and include VAT where applicable. The price charged will be the price displayed at the time of order.</p>
+<p>We accept: Credit/Debit Cards (Stripe), Bank Transfer, PayPal, Cryptocurrency (by arrangement).</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">3. Diamond &amp; Gemstone Authentication</h2>
+<p>All diamonds are certified by IGI or GIA. Certificates are provided with every purchase. Where products contain lab-grown diamonds, this will be clearly stated — lab-grown diamonds are chemically, physically, and optically identical to natural diamonds.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">4. Delivery &amp; Shipping</h2>
+<p>All items are shipped fully insured via tracked and signed-for delivery. Estimated delivery times: UK &amp; Isle of Man 1–3 business days · Europe 3–7 days · International 5–14 days. Orders over £5,000 qualify for free UK &amp; IoM shipping.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">5. Returns &amp; Refunds</h2>
+<p>As every piece is made to order, we do not accept returns unless an item is faulty. If your item arrives faulty or damaged, please contact us within 7 days of receipt with photographs. We will arrange a repair, replacement, or refund at our discretion.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">6. Resizing &amp; Alterations</h2>
+<p>One free ring resize is offered within 60 days of purchase. Additional resizing will incur charges based on complexity. Some designs cannot be resized — we will advise at time of purchase if this applies.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">7. Warranty &amp; Repairs</h2>
+<p>We warrant our workmanship for 12 months from date of purchase, covering manufacturing defects (not normal wear and tear, misuse, or third-party alterations). Lifetime repair services are available at competitive rates.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">8. Limitation of Liability</h2>
+<p>To the extent permitted by Isle of Man law, our liability is limited to the purchase price of the item. These terms are governed by the laws of the Isle of Man.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">9. Contact</h2>
+<p><a href="mailto:andy@manxcrowndiamonds.com" style="color:var(--gold)">andy@manxcrowndiamonds.com</a> · +44 7624 368505</p>`);
+const privacy=()=>_legalPage('Privacy Policy',`
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">What We Collect</h2>
+<p>We collect information you provide when placing an order or contacting us: name, email, delivery address, phone number, and order details. We also collect standard server logs (IP address, browser type) for security purposes.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">How We Use It</h2>
+<p>Your data is used solely to fulfil your order, communicate about it, and comply with legal obligations. We do not sell or share your personal data with third parties for marketing purposes. Payment processing is handled by Stripe — we never store card details.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">Cookies</h2>
+<p>This site uses only essential cookies (basket and wishlist stored locally in your browser). No tracking or advertising cookies are used.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">Your Rights</h2>
+<p>Under Isle of Man data protection law you have the right to access, correct, or request deletion of your personal data. Contact us at <a href="mailto:andy@manxcrowndiamonds.com" style="color:var(--gold)">andy@manxcrowndiamonds.com</a> to exercise these rights.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">Data Retention</h2>
+<p>Order records are retained for 7 years as required by Isle of Man tax law. All other data is deleted upon request or when no longer needed.</p>
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin:32px 0 12px">Contact</h2>
+<p><a href="mailto:andy@manxcrowndiamonds.com" style="color:var(--gold)">andy@manxcrowndiamonds.com</a> · +44 7624 368505</p>`);
+
+let _bfFiles=[];
+function bfInit(){
+ const area=document.getElementById('bUploadArea');
+ const fi=document.getElementById('b-f');
+ if(!area||!fi)return;
+ _bfFiles=[];bfRender();
+ area.addEventListener('click',()=>fi.click());
+ area.addEventListener('dragover',e=>{e.preventDefault();area.classList.add('over')});
+ area.addEventListener('dragleave',()=>area.classList.remove('over'));
+ area.addEventListener('drop',e=>{e.preventDefault();area.classList.remove('over');bfAdd(Array.from(e.dataTransfer.files))});
+ fi.addEventListener('change',()=>{bfAdd(Array.from(fi.files));fi.value='';});
+}
+function bfAdd(f){_bfFiles=[..._bfFiles,...f].slice(0,5);bfRender();}
+function bfRender(){
+ const el=document.getElementById('bFileList');if(!el)return;
+ el.innerHTML=_bfFiles.map((f,i)=>`<div style="display:flex;align-items:center;gap:6px;background:var(--tile);padding:4px 10px;font-size:13px;border-radius:2px">${esc(f.name)}<button type="button" onclick="bfRemove(${i})" style="background:none;border:0;cursor:pointer;color:var(--mut);font-size:16px;line-height:1;padding:0 2px">&times;</button></div>`).join('');
+}
+function bfRemove(i){_bfFiles.splice(i,1);bfRender();}
+async function wfSubmit(e){
+ e.preventDefault();
+ const btn=document.getElementById('wBtn');
+ const msg=document.getElementById('wMsg');
+ btn.disabled=true;btn.textContent='Sending…';
+ const fd=new FormData(document.getElementById('wf'));
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/andy@manxcrowndiamonds.com',{method:'POST',body:fd,headers:{Accept:'application/json'}});
+  if(r.ok){msg.textContent='Thanks — we\'ll be in touch within a day.';msg.style.display='block';document.getElementById('wf').reset();}
+  else{msg.textContent='Something went wrong — please email us directly.';msg.style.display='block';btn.disabled=false;btn.textContent='Send enquiry';}
+ }catch{msg.textContent='Something went wrong — please email us directly.';msg.style.display='block';btn.disabled=false;btn.textContent='Send enquiry';}
+}
+async function bfSubmit(){
+ const btn=document.getElementById('bBtn');
+ const msg=document.getElementById('bMsg');
+ const name=document.getElementById('b-n').value.trim();
+ const email=document.getElementById('b-e').value.trim();
+ const enquiry=document.getElementById('b-m').value.trim();
+ if(!name||!email||!enquiry){msg.textContent='Please fill in your name, email and idea.';return;}
+ btn.textContent='Sending…';btn.disabled=true;msg.textContent='';
+ const fd=new FormData();
+ fd.append('name',name);fd.append('email',email);
+ fd.append('phone',document.getElementById('b-p').value);
+ fd.append('piece',document.getElementById('b-t').value);
+ fd.append('budget',document.getElementById('b-b').value);
+ fd.append('enquiry',enquiry);
+ fd.append('inspiration_links',document.getElementById('b-l').value);
+ fd.append('_replyto',email);
+ fd.append('_subject','New bespoke enquiry — Manx Crown Diamonds');
+ _bfFiles.forEach(f=>fd.append('photos',f));
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/andy@manxcrowndiamonds.com',{method:'POST',headers:{Accept:'application/json'},body:fd});
+  const j=await r.json();
+  if(j.success==='true'||j.success===true){
+   msg.textContent='Thanks — we will be in touch within a day.';
+   document.getElementById('bf').reset();_bfFiles=[];bfRender();
+  } else {msg.textContent='Something went wrong. Please email andy@manxcrowndiamonds.com directly.';}
+ }catch(e){msg.textContent='Could not send — please email andy@manxcrowndiamonds.com directly.';}
+ btn.textContent='Send my brief';btn.disabled=false;
+}
+
+function coPlace(){
+ const v=id=>document.getElementById(id)?.value.trim();
+ const err=document.getElementById('coErr');
+ if(!v('co-fn')||!v('co-ln')||!v('co-em')||!v('co-ad')||!v('co-ci')||!v('co-pc')||!v('co-co')){
+  err.textContent='Please fill in all required fields.';err.style.display='block';err.scrollIntoView({behavior:'smooth',block:'center'});return;
  }
-
- resetAuto();
-
- // ── Mobile Nav ──
- function openMobileNav() {
- document.getElementById('mobileNav').classList.add('open');
- document.body.style.overflow = 'hidden';
+ err.style.display='none';
+ const btn=document.getElementById('coBtn');btn.textContent='Loading payment form…';btn.disabled=true;
+ const card=document.getElementById('sumup-card');card.style.display='block';
+ if(typeof SumUpCard!=='undefined'){
+  SumUpCard.mount({id:'sumup-card',locale:'en-GB',amount:sub(),currency:'GBP',description:'Manx Crown Diamonds order'});
+ } else {
+  card.innerHTML='<p class="mut" style="font-size:13px;padding:16px;background:#f9f9f9;border:1px solid var(--line)">On the live site, SumUp card entry loads here. Payment is processed securely — Visa, Mastercard and Amex accepted.</p>';
+  btn.style.display='none';
  }
- function closeMobileNav() {
- document.getElementById('mobileNav').classList.remove('open');
- document.body.style.overflow = '';
- }
+}
 
+/* ── Render ── */
+function badges(){$('#bc').textContent=count()||'';$('#wc').textContent=wish.length||''}
+let _prevShop='';
+function stickyUpdate(){
+ const stk=document.getElementById('stk');if(!stk)return;
+ const on=!!PS.id;
+ stk.classList.toggle('vis',on);
+ stk.setAttribute('aria-hidden',on?'false':'true');
+ const wa=document.getElementById('waBtn');if(wa)wa.style.bottom=on?'80px':'20px';
+ if(!on)return;
+ const p=byId[PS.id];
+ document.getElementById('stkName').textContent=p?.name||'';
+ document.getElementById('stkPrice').textContent=gbp(priceOf(PS));
+ const choices=[PS.carat,PS.clar&&PS.clar+' clarity',PS.metal,PS.letter&&'Letter '+PS.letter,PS.size&&(p?.cat==='rings'?'Size '+PS.size:PS.size)].filter(Boolean).join(' · ');
+ document.getElementById('stkChoices').textContent=choices||'Select your options below';
+}
+function render(keep){
+ const h=location.hash.slice(1)||'home';let html;
+ if(h==='home')html=home();
+ else if(h.startsWith('shop-')){const k=h.slice(5);if(k!==_prevShop){F.pg=1;_prevShop=k;}html=shop(k);}
+ else if(h.startsWith('p-'))html=pdp(h.slice(2));
+ else html=({bespoke,brief:bespoke,watches,about,help,contact,wishlist,basket,checkout,terms,privacy}[h]||notFound)();
+ if(!h.startsWith('p-'))PS={};
+ $('#app').innerHTML=html;
+ document.querySelectorAll('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+ badges();
+ stickyUpdate();
+ if(h==='bespoke'||h==='brief'){bfInit();}
+ if(h==='watches'){const wf=document.getElementById('wf');if(wf)wf.onsubmit=wfSubmit;}
+ if(h==='brief'){setTimeout(()=>$('#brief')?.scrollIntoView({behavior:'smooth'}),50);}else if(!keep)window.scrollTo(0,0);
+}
+function renderBag(){
+ $('#bagBody').innerHTML=cart.length?cart.map((l,i)=>lineHtml(l,i)).join(''):'<div class="empty"><p class="mut">Your basket is empty.</p><a class="btn" href="#shop-all" data-close>Browse the collection</a></div>';
+ $('#bagFoot').innerHTML=cart.length?`${totals()}<a class="btn wide" href="#checkout" style="margin-top:16px" data-close>Checkout →</a><a class="lnk" href="#basket" style="display:block;text-align:center;margin-top:10px;font-size:13px" data-close>View basket</a>`:'';badges();
+}
+const openBag=()=>{renderBag();$('#bag').classList.add('open')};
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)};
+function search(){const q=$('#q').value.trim().toLowerCase();const r=q?P.filter(p=>(p.name+' '+p.cat+' '+p.d).toLowerCase().includes(q)):P.filter(p=>p.tags.includes('best'));
+ $('#sres').innerHTML=(q?'':'<div class="mut" style="grid-column:1/-1;font-size:14px">Popular pieces</div>')+
+  (r.length?r.slice(0,8).map(p=>{const src=photo(p.id,0);return `<a href="#p-${p.id}"><div class="t">${src?`<img src="${src}" alt="${esc(p.name)}">`:`<div style="background:var(--tile);width:100%;height:100%"></div>`}</div>${p.name}<br><span class="mut">From ${gbp(minPrice(p))}</span></a>`}).join(''):`<p class="mut" style="grid-column:1/-1">Nothing matches "${esc(q)}". <a href="#bespoke">We could make it for you.</a></p>`)}
+const closeSearch=()=>$('#sbox').classList.remove('open');
 
- // Hero background logo parallax
- (function() {
- var logo = document.getElementById('heroBgLogo');
- if (!logo) return;
- function onScroll() {
- var offset = window.scrollY * 0.4;
- logo.style.transform = 'translate(-50%, calc(-50% + ' + offset + 'px))';
- }
- window.addEventListener('scroll', onScroll, { passive: true });
- onScroll();
- })();
+window.addEventListener('hashchange',()=>{closeSearch();$('#mnav').classList.remove('open');clearInterval(_hTimer);render()});
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
+ if(d.close!==undefined){t.closest('.drawer,.modal,.mnav')?.classList.remove('open');if(t.tagName!=='A')return}
+ if(d.dot!==undefined){goSlide(+d.dot);clearInterval(_hTimer);startCarousel();}
+ if(t.id==='burger')$('#mnav').classList.add('open');
+ if(t.id==='bagBtn')openBag();
+ if(t.id==='searchBtn'){$('#sbox').classList.add('open');search();$('#q').focus()}
+ if(t.id==='sclose')closeSearch();
+ if(d.wish){const i=wish.indexOf(d.wish);i<0?wish.push(d.wish):wish.splice(i,1);save('wish',wish);toast(i<0?'Saved to wishlist':'Removed from wishlist');render(true)}
+ if(d.sizeguide!==undefined){$('#mbox').innerHTML=`<button class="tb x" data-close aria-label="Close"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>`+sizeTable();$('#modal').classList.add('open')}
+ if(d.view){PS.view=+d.view;render(true)}
+ if(d.o){const i=d.o.indexOf(':');const oKey=d.o.slice(0,i),oVal=d.o.slice(i+1);PS[oKey]=oVal;if(oKey==='metal'){const mk=metalKeyOf(oVal);const mpv=(MP[PS.id]||{})[mk];PS.metalPrice=!mk?0:(mpv===true?0:(mpv??0));}PS.err='';render(true)}
+ if(d.q){PS.qty=Math.max(1,Math.min(10,PS.qty+ +d.q));render(true)}
+ if(t.id==='stkAdd'){document.getElementById('add')?.click();return;}
+ if(t.id==='add'){const p=byId[PS.id];if(sizeOpts(p).length&&!PS.size){PS.err=p.cat==='rings'?'Please choose a ring size':'Please choose a length';render(true);return}
+  const l={id:p.id,carat:PS.carat,clar:PS.clar,metal:PS.metal,metalPrice:PS.metalPrice||0,size:PS.size,letter:PS.letter,qty:PS.qty};
+  const f=cart.find(x=>['id','carat','clar','metal','metalPrice','size','letter'].every(k=>x[k]===l[k]));if(f)f.qty+=l.qty;else cart.push(l);save('cart',cart);openBag()}
+ if(d.lq){const[i,n]=d.lq.split(':').map(Number);cart[i].qty+=n;if(cart[i].qty<1)cart.splice(i,1);save('cart',cart);renderBag()}
+ if(d.rm){cart.splice(+d.rm,1);save('cart',cart);renderBag()}
+ if(t.dataset.spg){F.pg=+t.dataset.spg;render(true);window.scrollTo(0,0);return}
+ if(t.id==='fClear'){F={sh:'',pr:'',sort:F.sort,pg:1};render(true)}
+});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.id==='fSh'){F.sh=t.value;F.pg=1;render(true)}
+ if(t.id==='fPr'){F.pr=t.value;F.pg=1;render(true)}
+ if(t.id==='fSort'){F.sort=t.value;F.pg=1;render(true)}
+});
+document.addEventListener('input',e=>{if(e.target.id==='q')search()});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+ if(f.id==='bf')$('#bMsg').textContent='Thanks — on the live site this would go straight to us.';
+ if(f.id==='cf')$('#cMsg').textContent='Thanks — on the live site this would be emailed to us.';
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSearch();document.querySelectorAll('.open').forEach(x=>x.classList.remove('open'))}});
+render();
+}
 </script>
 </body>
 </html>
