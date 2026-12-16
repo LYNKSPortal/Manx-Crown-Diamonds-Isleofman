@@ -1012,16 +1012,23 @@ async function wfSubmit(e){
  if(!name||!email||!watch){msg.style.color='';msg.textContent='Please fill in your name, email and what you\'re looking for.';return;}
  btn.disabled=true;btn.textContent='Sending…';msg.textContent='';
  const fd=new FormData();
+ fd.append('access_key','439d4f26-f538-4009-8d64-1b1c85fa7127');
  fd.append('name',name);fd.append('email',email);
  fd.append('phone',form.querySelector('[name="phone"]').value);
  fd.append('condition',form.querySelector('[name="condition"]').value);
  fd.append('watch',watch);
- fd.append('_subject','Watch enquiry — Manx Crown Diamonds');
- fd.append('_template','table');fd.append('_replyto',email);
- fetch('https://formsubmit.co/andy@manxcrowndiamonds.com',{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{});
- await new Promise(r=>setTimeout(r,1500));
- msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
- form.reset();btn.disabled=false;btn.textContent='Send enquiry';
+ fd.append('subject','Watch enquiry — Manx Crown Diamonds');
+ fd.append('replyto',email);
+ try{
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:fd});
+  const d=await r.json();
+  if(!d.success)throw new Error(d.message);
+  msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
+  form.reset();
+ }catch(err){
+  msg.style.color='';msg.textContent='Something went wrong — please email andy@manxcrowndiamonds.com directly.';
+ }
+ btn.disabled=false;btn.textContent='Send enquiry';
 }
 async function bfSubmit(){
  const btn=document.getElementById('bBtn');
@@ -1032,19 +1039,25 @@ async function bfSubmit(){
  if(!name||!email||!enquiry){msg.style.color='';msg.textContent='Please fill in your name, email and idea.';return;}
  btn.textContent='Sending…';btn.disabled=true;msg.textContent='';
  const fd=new FormData();
+ fd.append('access_key','439d4f26-f538-4009-8d64-1b1c85fa7127');
  fd.append('name',name);fd.append('email',email);
  fd.append('phone',document.getElementById('b-p').value);
  fd.append('piece',document.getElementById('b-t').value);
  fd.append('budget',document.getElementById('b-b').value);
  fd.append('enquiry',enquiry);
  fd.append('inspiration_links',document.getElementById('b-l').value);
- fd.append('_subject','Bespoke enquiry — Manx Crown Diamonds');
- fd.append('_template','table');fd.append('_replyto',email);
+ fd.append('subject','Bespoke enquiry — Manx Crown Diamonds');
+ fd.append('replyto',email);
  _bfFiles.forEach(f=>fd.append('photos',f));
- fetch('https://formsubmit.co/andy@manxcrowndiamonds.com',{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{});
- await new Promise(r=>setTimeout(r,1500));
- msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
- document.getElementById('bf').reset();_bfFiles=[];bfRender();
+ try{
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:fd});
+  const d=await r.json();
+  if(!d.success)throw new Error(d.message);
+  msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
+  document.getElementById('bf').reset();_bfFiles=[];bfRender();
+ }catch(err){
+  msg.style.color='';msg.textContent='Something went wrong — please email andy@manxcrowndiamonds.com directly.';
+ }
  btn.textContent='Send my brief';btn.disabled=false;
 }
 
@@ -1174,12 +1187,17 @@ document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target
   if(btn){btn.textContent='Sending…';btn.disabled=true;}
   msg.textContent='';
   const fd=new FormData();
+  fd.append('access_key','439d4f26-f538-4009-8d64-1b1c85fa7127');
   fd.append('name',name);fd.append('email',email);fd.append('message',message);
-  fd.append('_subject','Contact — Manx Crown Diamonds');
-  fd.append('_template','table');fd.append('_replyto',email);
-  fetch('https://formsubmit.co/andy@manxcrowndiamonds.com',{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{});
-  await new Promise(r=>setTimeout(r,1500));
-  msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch soon.';f.reset();
+  fd.append('subject','Contact — Manx Crown Diamonds');fd.append('replyto',email);
+  try{
+   const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:fd});
+   const d=await r.json();
+   if(!d.success)throw new Error(d.message);
+   msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch soon.';f.reset();
+  }catch(err){
+   msg.style.color='';msg.textContent='Something went wrong — please email andy@manxcrowndiamonds.com directly.';
+  }
   if(btn){btn.textContent='Send message';btn.disabled=false;}
  }
 });
