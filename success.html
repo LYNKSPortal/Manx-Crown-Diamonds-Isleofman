@@ -191,9 +191,6 @@ header { background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.08); }
  var fd = new FormData();
  var ref = order ? order.orderRef : 'MCD Order';
  var customerName = order ? (order.firstName + ' ' + order.lastName) : '';
- fd.append('_subject', 'PAYMENT CONFIRMED — ' + ref + ' — ' + customerName + ' — £' + (total||0).toLocaleString());
- fd.append('_captcha', 'false');
- fd.append('_template', 'table');
  fd.append('Status', 'PAYMENT CONFIRMED via SumUp');
  if (order) {
  fd.append('Order Ref', order.orderRef);
@@ -205,13 +202,15 @@ header { background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.08); }
  fd.append('Postcode', order.postcode || '');
  fd.append('Country', order.country || '');
  fd.append('Notes', order.notes || 'None');
- fd.append('_replyto', order.email);
+ fd.append('replyto', order.email);
  }
  fd.append('Items', itemsText);
  fd.append('Total', '£' + (total||0).toLocaleString());
- fetch('https://formsubmit.co/ajax/andy@manxcrowndiamonds.com', { method:'POST', body:fd }).catch(function(){});
+ fd.append('access_key', '439d4f26-f538-4009-8d64-1b1c85fa7127');
+ fd.append('subject', 'PAYMENT CONFIRMED — ' + ref + ' — ' + customerName + ' — £' + (total||0).toLocaleString());
+ fetch('https://api.web3forms.com/submit', { method:'POST', body:fd }).catch(function(){});
 
- // Confirmation + T&C email to customer
+ // Confirmation email to customer
  if (order && order.email) {
  var tc = [
  'ORDER CONFIRMATION — ' + order.orderRef,
@@ -258,10 +257,12 @@ header { background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.08); }
  ].join('\n');
 
  var fd2 = new FormData();
- fd2.append('_subject', 'Your Manx Crown Diamonds Order — ' + order.orderRef);
- fd2.append('_captcha', 'false');
- fd2.append('Message', tc);
- fetch('https://formsubmit.co/ajax/' + order.email, { method:'POST', body:fd2 }).catch(function(){});
+ fd2.append('access_key', '439d4f26-f538-4009-8d64-1b1c85fa7127');
+ fd2.append('subject', 'Your Manx Crown Diamonds Order — ' + order.orderRef);
+ fd2.append('to', order.email);
+ fd2.append('from_name', 'Manx Crown Diamonds');
+ fd2.append('message', tc);
+ fetch('https://api.web3forms.com/submit', { method:'POST', body:fd2 }).catch(function(){});
  }
  } catch(e){}
  })();
