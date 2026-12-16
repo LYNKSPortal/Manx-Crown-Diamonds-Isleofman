@@ -1079,7 +1079,9 @@ function stickyUpdate(){
  document.getElementById('stkName').textContent=p?.name||'';
  document.getElementById('stkPrice').textContent=gbp(priceOf(PS));
  const choices=[PS.carat,PS.clar&&PS.clar+' clarity',PS.metal,PS.letter&&'Letter '+PS.letter,PS.size&&(p?.cat==='rings'?'Size '+PS.size:PS.size)].filter(Boolean).join(' · ');
- document.getElementById('stkChoices').textContent=choices||'Select your options below';
+ const sc=document.getElementById('stkChoices');
+ if(PS.err){sc.textContent=PS.err;sc.style.color='#c0392b';}
+ else{sc.textContent=choices||'Select your options below';sc.style.color='';}
 }
 function render(keep){
  const h=location.hash.slice(1)||'home';let html;
