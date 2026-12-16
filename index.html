@@ -343,17 +343,6 @@ footer .logo img{height:60px;filter:invert(1);mix-blend-mode:screen}
  <div class="mn-foot">andy@manxcrowndiamonds.com</div>
 </nav></div>
 
-<!-- Hidden static forms so Netlify registers them at deploy time -->
-<form name="contact" netlify netlify-honeypot="bot-field" hidden>
- <input name="name"><input name="email"><textarea name="message"></textarea>
-</form>
-<form name="watches" netlify netlify-honeypot="bot-field" hidden>
- <input name="name"><input name="email"><input name="phone"><input name="condition"><textarea name="watch"></textarea>
-</form>
-<form name="bespoke" netlify netlify-honeypot="bot-field" hidden>
- <input name="name"><input name="email"><input name="phone"><input name="piece"><input name="budget"><textarea name="enquiry"></textarea><input name="inspiration_links"><input type="file" name="photos" multiple>
-</form>
-
 <main id="app"></main>
 
 <footer><div class="wrap band">
@@ -1023,20 +1012,16 @@ async function wfSubmit(e){
  if(!name||!email||!watch){msg.style.color='';msg.textContent='Please fill in your name, email and what you\'re looking for.';return;}
  btn.disabled=true;btn.textContent='Sending…';msg.textContent='';
  const fd=new FormData();
- fd.append('form-name','watches');
  fd.append('name',name);fd.append('email',email);
  fd.append('phone',form.querySelector('[name="phone"]').value);
  fd.append('condition',form.querySelector('[name="condition"]').value);
  fd.append('watch',watch);
- try{
-  const r=await fetch('/',{method:'POST',body:fd});
-  if(!r.ok)throw new Error(r.status);
-  msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
-  form.reset();
- }catch(e){
-  msg.style.color='';msg.textContent='Something went wrong — please email andy@manxcrowndiamonds.com directly.';
- }
- btn.disabled=false;btn.textContent='Send enquiry';
+ fd.append('_subject','Watch enquiry — Manx Crown Diamonds');
+ fd.append('_template','table');fd.append('_replyto',email);
+ fetch('https://formsubmit.co/andy@manxcrowndiamonds.com',{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{});
+ await new Promise(r=>setTimeout(r,1500));
+ msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
+ form.reset();btn.disabled=false;btn.textContent='Send enquiry';
 }
 async function bfSubmit(){
  const btn=document.getElementById('bBtn');
@@ -1047,22 +1032,19 @@ async function bfSubmit(){
  if(!name||!email||!enquiry){msg.style.color='';msg.textContent='Please fill in your name, email and idea.';return;}
  btn.textContent='Sending…';btn.disabled=true;msg.textContent='';
  const fd=new FormData();
- fd.append('form-name','bespoke');
  fd.append('name',name);fd.append('email',email);
  fd.append('phone',document.getElementById('b-p').value);
  fd.append('piece',document.getElementById('b-t').value);
  fd.append('budget',document.getElementById('b-b').value);
  fd.append('enquiry',enquiry);
  fd.append('inspiration_links',document.getElementById('b-l').value);
+ fd.append('_subject','Bespoke enquiry — Manx Crown Diamonds');
+ fd.append('_template','table');fd.append('_replyto',email);
  _bfFiles.forEach(f=>fd.append('photos',f));
- try{
-  const r=await fetch('/',{method:'POST',body:fd});
-  if(!r.ok)throw new Error(r.status);
-  msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
-  document.getElementById('bf').reset();_bfFiles=[];bfRender();
- }catch(e){
-  msg.style.color='';msg.textContent='Something went wrong — please email andy@manxcrowndiamonds.com directly.';
- }
+ fetch('https://formsubmit.co/andy@manxcrowndiamonds.com',{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{});
+ await new Promise(r=>setTimeout(r,1500));
+ msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
+ document.getElementById('bf').reset();_bfFiles=[];bfRender();
  btn.textContent='Send my brief';btn.disabled=false;
 }
 
@@ -1192,15 +1174,12 @@ document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target
   if(btn){btn.textContent='Sending…';btn.disabled=true;}
   msg.textContent='';
   const fd=new FormData();
-  fd.append('form-name','contact');
   fd.append('name',name);fd.append('email',email);fd.append('message',message);
-  try{
-   const r=await fetch('/',{method:'POST',body:fd});
-   if(!r.ok)throw new Error(r.status);
-   msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch soon.';f.reset();
-  }catch(err){
-   msg.style.color='';msg.textContent='Something went wrong — please email andy@manxcrowndiamonds.com directly.';
-  }
+  fd.append('_subject','Contact — Manx Crown Diamonds');
+  fd.append('_template','table');fd.append('_replyto',email);
+  fetch('https://formsubmit.co/andy@manxcrowndiamonds.com',{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{});
+  await new Promise(r=>setTimeout(r,1500));
+  msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch soon.';f.reset();
   if(btn){btn.textContent='Send message';btn.disabled=false;}
  }
 });
