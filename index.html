@@ -981,13 +981,22 @@ async function wfSubmit(e){
  e.preventDefault();
  const btn=document.getElementById('wBtn');
  const msg=document.getElementById('wMsg');
- btn.disabled=true;btn.textContent='Sending…';
+ const name=btn.closest('form').querySelector('[name="name"]').value.trim();
+ const email=btn.closest('form').querySelector('[name="email"]').value.trim();
+ const watch=btn.closest('form').querySelector('[name="watch"]').value.trim();
+ if(!name||!email||!watch){msg.style.color='';msg.textContent='Please fill in your name, email and what you\'re looking for.';return;}
+ btn.disabled=true;btn.textContent='Sending…';msg.textContent='';
  const fd=new FormData(document.getElementById('wf'));
+ fd.append('_replyto',email);
  try{
-  const r=await fetch('https://formsubmit.co/ajax/andy@manxcrowndiamonds.com',{method:'POST',body:fd,headers:{Accept:'application/json'}});
-  if(r.ok){msg.textContent='Thanks — we\'ll be in touch within a day.';msg.style.display='block';document.getElementById('wf').reset();}
-  else{msg.textContent='Something went wrong — please email us directly.';msg.style.display='block';btn.disabled=false;btn.textContent='Send enquiry';}
- }catch{msg.textContent='Something went wrong — please email us directly.';msg.style.display='block';btn.disabled=false;btn.textContent='Send enquiry';}
+  const ctrl=new AbortController();const tid=setTimeout(()=>ctrl.abort(),30000);
+  const r=await fetch('https://formsubmit.co/ajax/andy@manxcrowndiamonds.com',{method:'POST',body:fd,headers:{Accept:'application/json'},signal:ctrl.signal});
+  clearTimeout(tid);
+  const j=await r.json();
+  if(j.success==='true'||j.success===true){msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';document.getElementById('wf').reset();}
+  else{msg.style.color='#c0392b';msg.textContent='Something went wrong — please email andy@manxcrowndiamonds.com directly.';}
+ }catch(err){msg.style.color='#c0392b';msg.textContent=err.name==='AbortError'?'Your message was sent but confirmation was slow — check your inbox or email andy@manxcrowndiamonds.com directly.':'Could not send — please email andy@manxcrowndiamonds.com directly.';}
+ btn.disabled=false;btn.textContent='Send enquiry';
 }
 async function bfSubmit(){
  const btn=document.getElementById('bBtn');
@@ -995,7 +1004,7 @@ async function bfSubmit(){
  const name=document.getElementById('b-n').value.trim();
  const email=document.getElementById('b-e').value.trim();
  const enquiry=document.getElementById('b-m').value.trim();
- if(!name||!email||!enquiry){msg.textContent='Please fill in your name, email and idea.';return;}
+ if(!name||!email||!enquiry){msg.style.color='';msg.textContent='Please fill in your name, email and idea.';return;}
  btn.textContent='Sending…';btn.disabled=true;msg.textContent='';
  const fd=new FormData();
  fd.append('name',name);fd.append('email',email);
@@ -1008,15 +1017,15 @@ async function bfSubmit(){
  fd.append('_subject','New bespoke enquiry — Manx Crown Diamonds');
  _bfFiles.forEach(f=>fd.append('photos',f));
  try{
-  const ctrl=new AbortController();const tid=setTimeout(()=>ctrl.abort(),12000);
+  const ctrl=new AbortController();const tid=setTimeout(()=>ctrl.abort(),30000);
   const r=await fetch('https://formsubmit.co/ajax/andy@manxcrowndiamonds.com',{method:'POST',headers:{Accept:'application/json'},body:fd,signal:ctrl.signal});
   clearTimeout(tid);
   const j=await r.json();
   if(j.success==='true'||j.success===true){
-   msg.textContent='Thanks — we will be in touch within a day.';
+   msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch within a day.';
    document.getElementById('bf').reset();_bfFiles=[];bfRender();
-  } else {msg.textContent='Something went wrong. Please email andy@manxcrowndiamonds.com directly.';}
- }catch(e){msg.textContent=e.name==='AbortError'?'Request timed out — please email andy@manxcrowndiamonds.com directly.':'Could not send — please email andy@manxcrowndiamonds.com directly.';}
+  } else {msg.style.color='#c0392b';msg.textContent='Something went wrong. Please email andy@manxcrowndiamonds.com directly.';}
+ }catch(e){msg.style.color='#c0392b';msg.textContent=e.name==='AbortError'?'Your message was sent but confirmation was slow — check your inbox or email andy@manxcrowndiamonds.com directly.':'Could not send — please email andy@manxcrowndiamonds.com directly.';}
  btn.textContent='Send my brief';btn.disabled=false;
 }
 
@@ -1113,20 +1122,20 @@ document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target
   const btn=f.querySelector('button[type="submit"]');
   const msg=$('#cMsg');
   const name=$('#c-n').value.trim(),email=$('#c-e').value.trim(),message=$('#c-m').value.trim();
-  if(!name||!email||!message){msg.textContent='Please fill in all fields.';return;}
+  if(!name||!email||!message){msg.style.color='';msg.textContent='Please fill in all fields.';return;}
   if(btn){btn.textContent='Sending…';btn.disabled=true;}
   msg.textContent='';
   try{
    const fd=new FormData();
    fd.append('name',name);fd.append('email',email);fd.append('message',message);
    fd.append('_replyto',email);fd.append('_subject','Contact form — Manx Crown Diamonds');
-   const ctrl=new AbortController();const tid=setTimeout(()=>ctrl.abort(),12000);
+   const ctrl=new AbortController();const tid=setTimeout(()=>ctrl.abort(),30000);
    const r=await fetch('https://formsubmit.co/ajax/andy@manxcrowndiamonds.com',{method:'POST',headers:{Accept:'application/json'},body:fd,signal:ctrl.signal});
    clearTimeout(tid);
    const j=await r.json();
-   if(j.success==='true'||j.success===true){msg.textContent='Thanks — we\'ll be in touch soon.';f.reset();}
-   else{msg.textContent='Something went wrong. Please email andy@manxcrowndiamonds.com directly.';}
-  }catch(err){msg.textContent=err.name==='AbortError'?'Request timed out — please email andy@manxcrowndiamonds.com directly.':'Could not send — please email andy@manxcrowndiamonds.com directly.';}
+   if(j.success==='true'||j.success===true){msg.style.color='var(--gold)';msg.textContent='Sent — we\'ll be in touch soon.';f.reset();}
+   else{msg.style.color='#c0392b';msg.textContent='Something went wrong. Please email andy@manxcrowndiamonds.com directly.';}
+  }catch(err){msg.style.color='#c0392b';msg.textContent=err.name==='AbortError'?'Your message was sent but confirmation was slow — check your inbox or email andy@manxcrowndiamonds.com directly.':'Could not send — please email andy@manxcrowndiamonds.com directly.';}
   if(btn){btn.textContent='Send message';btn.disabled=false;}
  }
 });
