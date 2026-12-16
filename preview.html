@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manx Crown Diamonds — Redesign Preview</title>
+<title>Manx Crown Diamonds — Luxury Lab-Grown Diamond Jewellery, Isle of Man</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -1052,10 +1052,10 @@ function stickyUpdate(){
 }
 function render(keep){
  const h=location.hash.slice(1)||'home';let html;
- if(h==='home')html=home();
- else if(h.startsWith('shop-')){const k=h.slice(5);if(k!==_prevShop){F.pg=1;_prevShop=k;}html=shop(k);}
- else if(h.startsWith('p-'))html=pdp(h.slice(2));
- else html=({bespoke,brief:bespoke,watches,about,help,contact,wishlist,basket,checkout,terms,privacy}[h]||notFound)();
+ if(h==='home'){html=home();document.title='Manx Crown Diamonds — Luxury Lab-Grown Diamond Jewellery, Isle of Man';}
+ else if(h.startsWith('shop-')){const k=h.slice(5);if(k!==_prevShop){F.pg=1;_prevShop=k;}html=shop(k);const shopName={all:'All Jewellery',rings:'Rings',earrings:'Earrings',bracelets:'Bracelets',necklaces:'Necklaces'}[k]||'Collection';document.title=shopName+' — Manx Crown Diamonds';}
+ else if(h.startsWith('p-')){const pid=h.slice(2);const prod=byId[pid];html=pdp(pid);document.title=(prod?prod.name:'Product')+' — Manx Crown Diamonds';}
+ else{html=({bespoke,brief:bespoke,watches,about,help,contact,wishlist,basket,checkout,terms,privacy}[h]||notFound)();const pageNames={bespoke:'Bespoke Design',brief:'Bespoke Design',watches:'Watch Concierge',about:'Our Story',help:'Delivery & Returns',contact:'Contact',wishlist:'Wishlist',basket:'Your Basket',checkout:'Checkout',terms:'Terms & Conditions',privacy:'Privacy Policy'};document.title=(pageNames[h]||'Page')+' — Manx Crown Diamonds';}
  if(!h.startsWith('p-'))PS={};
  $('#app').innerHTML=html;
  document.querySelectorAll('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
