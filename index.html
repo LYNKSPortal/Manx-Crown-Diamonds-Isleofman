@@ -904,7 +904,7 @@ return `<div class="wrap band" style="max-width:1060px"><h1>Checkout</h1>
    ${[['🔒','256-bit SSL','Secure checkout'],['💎','IGI Certified','Authenticated diamonds'],['📦','Fully insured','Tracked delivery']].map(([ic,t,s])=>`<div style="border:1px solid rgba(201,169,97,0.25);padding:14px 10px;text-align:center;background:var(--tile)"><div style="font-size:20px;margin-bottom:6px">${ic}</div><div style="font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:600;color:var(--vel)">${t}</div><div style="font-size:10px;color:var(--mut);margin-top:2px">${s}</div></div>`).join('')}
   </div>
   <p style="font-size:12px;color:var(--mut);margin-bottom:16px">Secured by SumUp · Visa · Mastercard · Amex · 256-bit SSL</p>
-  <button class="btn wide" id="coBtn" onclick="coPlace()">Pay Now →</button>
+  <button class="btn wide" id="coBtn">Pay Now →</button>
   <p id="coErr" style="display:none;color:#c0392b;font-size:13px;margin-top:12px"></p>
   <div id="sumup-card" style="display:none;margin-top:24px"></div>
  </div>
@@ -1094,6 +1094,7 @@ function render(keep){
  stickyUpdate();
  if(h==='bespoke'||h==='brief'){bfInit();}
  if(h==='watches'){const wf=document.getElementById('wf');if(wf)wf.onsubmit=wfSubmit;}
+ if(h==='checkout'){const cb=document.getElementById('coBtn');if(cb)cb.onclick=coPlace;}
  if(h==='brief'){setTimeout(()=>$('#brief')?.scrollIntoView({behavior:'smooth'}),50);}else if(!keep)window.scrollTo(0,0);
 }
 function renderBag(){
