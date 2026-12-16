@@ -6,6 +6,7 @@
 <title>Manx Crown Diamonds — Luxury Lab-Grown Diamond Jewellery, Isle of Man</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js"></script>
 <style>
 /* ── Preview banner ── */
 /* ── Tokens: live-site navy/gold colorway ── */
@@ -1021,7 +1022,7 @@ async function bfSubmit(){
  btn.textContent='Send my brief';btn.disabled=false;
 }
 
-function coPlace(){
+async function coPlace(){
  const v=id=>document.getElementById(id)?.value.trim();
  const err=document.getElementById('coErr');
  if(!v('co-fn')||!v('co-ln')||!v('co-em')||!v('co-ad')||!v('co-ci')||!v('co-pc')||!v('co-co')){
@@ -1029,13 +1030,39 @@ function coPlace(){
  }
  err.style.display='none';
  const btn=document.getElementById('coBtn');btn.textContent='Loading payment form…';btn.disabled=true;
- const card=document.getElementById('sumup-card');card.style.display='block';
- if(typeof SumUpCard!=='undefined'){
-  SumUpCard.mount({id:'sumup-card',locale:'en-GB',amount:sub(),currency:'GBP',description:'Manx Crown Diamonds order'});
- } else {
-  card.innerHTML='<p class="mut" style="font-size:13px;padding:16px;background:#f9f9f9;border:1px solid var(--line)">On the live site, SumUp card entry loads here. Payment is processed securely — Visa, Mastercard and Amex accepted.</p>';
-  btn.style.display='none';
+ const orderRef='MCD-'+Date.now().toString(36).toUpperCase().slice(-6);
+ const total=sub();
+ const itemList=cart.map(l=>{const p=byId[l.id];return(p?.name||l.id)+' — '+gbp(priceOf(l))+(l.qty>1?' x'+l.qty:'');}).join('\n');
+ localStorage.setItem('mcdPendingOrder',JSON.stringify({
+  orderRef,firstName:v('co-fn'),lastName:v('co-ln'),email:v('co-em'),phone:v('co-ph'),
+  address:v('co-ad'),city:v('co-ci'),postcode:v('co-pc'),country:v('co-co'),notes:v('co-no'),
+  total,itemList,basket:cart
+ }));
+ let checkoutId;
+ try{
+  const res=await fetch('https://mcd-sumup.andrewasbridge1.workers.dev',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+   checkout_reference:orderRef,amount:parseFloat(total.toFixed(2)),currency:'GBP',
+   description:'Manx Crown Diamonds — '+orderRef,
+   redirect_url:'https://www.manxcrowndiamonds.com/success.html?ref='+orderRef
+  })});
+  if(!res.ok){const e=await res.json().catch(()=>({}));throw new Error(e.message||'Payment setup failed');}
+  checkoutId=(await res.json()).id;
+ }catch(e){
+  err.textContent=e.message||'Could not load payment form. Please try again.';err.style.display='block';
+  btn.textContent='Pay Now →';btn.disabled=false;return;
  }
+ btn.style.display='none';
+ const card=document.getElementById('sumup-card');card.style.display='block';
+ SumUpCard.mount({
+  id:'sumup-card',checkoutId,
+  onResponse:function(type){
+   if(type==='success'){window.location.href='https://www.manxcrowndiamonds.com/success.html?ref='+orderRef;}
+   else if(type==='error'){
+    card.style.display='none';btn.style.display='block';btn.textContent='Pay Now →';btn.disabled=false;
+    err.textContent='Payment failed — please try again.';err.style.display='block';
+   }
+  }
+ });
 }
 
 /* ── Render ── */
